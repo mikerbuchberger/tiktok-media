@@ -14,7 +14,8 @@
    "caption_tiktok": "dein nacken ist immer fest egal wie oft du massierst? der test auf folie 4 dauert 2 min #faszien #nackenschmerzen #verspannungen #nervensystem #haltung",
    "caption_facebook": "",
    "status": "gepostet",
-   "datum": "2026-12-01 15:07"
+   "datum": "2026-12-01 15:07",
+   "aufrufe_47min": 82
   },
   {
    "id": "N01",
@@ -23,8 +24,12 @@
    "folien": 6,
    "caption_tiktok": "stress oder burnout? die meisten verwechseln das und machen dann genau das falsche #burnout #stress #nervensystem #erschöpfung #mentalegesundheit",
    "caption_facebook": "",
-   "status": "bereit",
-   "datum": ""
+   "status": "geplant",
+   "datum": "2026-12-02 07:30",
+   "metricool": {
+    "tiktok": 449562029,
+    "facebook": 449562106
+   }
   },
   {
    "id": "N03",
@@ -33,8 +38,12 @@
    "folien": 6,
    "caption_tiktok": "warum dich manchmal schon eine mail komplett aus der bahn wirft #nervensystem #toleranzfenster #stress #trauma #selbstregulation",
    "caption_facebook": "",
-   "status": "bereit",
-   "datum": ""
+   "status": "geplant",
+   "datum": "2026-12-02 12:30",
+   "metricool": {
+    "tiktok": 449562073,
+    "facebook": 449562145
+   }
   },
   {
    "id": "N02",
