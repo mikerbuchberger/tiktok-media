@@ -52,8 +52,12 @@
    "folien": 6,
    "caption_tiktok": "nummer 4 hält fast jeder für normal. wie viele hast du? #nervensystem #dauerstress #stress #anspannung #mentalegesundheit",
    "caption_facebook": "",
-   "status": "bereit",
-   "datum": ""
+   "status": "geplant",
+   "datum": "2026-12-01 21:00",
+   "metricool": {
+    "tiktok": 449775980,
+    "facebook": 449775999
+   }
   },
   {
    "id": "N04",
