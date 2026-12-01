@@ -1,0 +1,100 @@
+{
+ "regeln": [
+  "Pro Tag 2 Folienposts: 07:30 und 12:30 Europe/Berlin, je TikTok (autoAddMusic) + Facebook (POST, Link zur Startseite im ersten Kommentar)",
+  "Bilder: https://raw.githubusercontent.com/mikerbuchberger/tiktok-media/main/<ordner>/<NN>.jpg",
+  "Nach dem Einplanen status=geplant und datum setzen",
+  "Keine Website auf Folien, kein Löschen von Posts"
+ ],
+ "posts": [
+  {
+   "id": "TX01",
+   "titel": "Dein Nackenschmerz beginnt im Fuß",
+   "ordner": "2026-12-01_TX01",
+   "folien": 6,
+   "caption_tiktok": "dein nacken ist immer fest egal wie oft du massierst? der test auf folie 4 dauert 2 min #faszien #nackenschmerzen #verspannungen #nervensystem #haltung",
+   "caption_facebook": "",
+   "status": "gepostet",
+   "datum": "2026-12-01 15:07"
+  },
+  {
+   "id": "N01",
+   "titel": "Stress oder Burnout?",
+   "ordner": "2026-12-02_N01_Stress_oder_Burnout",
+   "folien": 6,
+   "caption_tiktok": "stress oder burnout? die meisten verwechseln das und machen dann genau das falsche #burnout #stress #nervensystem #erschöpfung #mentalegesundheit",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "N03",
+   "titel": "Warum dich Kleinigkeiten aus der Bahn werfen",
+   "ordner": "2026-12-02_N03_Toleranzfenster",
+   "folien": 6,
+   "caption_tiktok": "warum dich manchmal schon eine mail komplett aus der bahn wirft #nervensystem #toleranzfenster #stress #trauma #selbstregulation",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "N02",
+   "titel": "7 Anzeichen für Dauerstress",
+   "ordner": "2026-12-02_N02_Anzeichen_Dauerstress",
+   "folien": 6,
+   "caption_tiktok": "nummer 4 hält fast jeder für normal. wie viele hast du? #nervensystem #dauerstress #stress #anspannung #mentalegesundheit",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "N04",
+   "titel": "Wenn du immer der Starke warst",
+   "ordner": "2026-12-02_N04_Immer_der_Starke",
+   "folien": 6,
+   "caption_tiktok": "vielleicht erkennst du dich wieder. schick es jemandem, der immer für alle da ist #innerearbeit #muster #selbstwert #peoplepleasing #nervensystem",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "TX05",
+   "titel": "5 Minuten Atmen schlagen Meditation",
+   "ordner": "2026-12-02_TX05_neu",
+   "folien": 6,
+   "caption_tiktok": "5 min atmen am tag und die stimmung wird besser als mit meditation. gibt sogar ne studie dazu #atemübung #breathwork #stress #nervensystem #vagusnerv",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "TX04",
+   "titel": "Was dich an anderen triggert, gehört zu dir",
+   "ordner": "2026-12-02_TX04_neu",
+   "folien": 6,
+   "caption_tiktok": "was dich an anderen am meisten nervt sagt viel über dich. übung auf folie 4 #schattenarbeit #innerearbeit #projektion #muster #selbstreflexion",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "TX07",
+   "titel": "Warum dein Körper zittern will",
+   "ordner": "2026-12-02_TX07_neu",
+   "folien": 6,
+   "caption_tiktok": "tiere zittern stress einfach ab. so fängst du mit tre an #tre #stressabbau #psoas #nervensystem #trauma",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  },
+  {
+   "id": "TX03",
+   "titel": "In welchem Zustand ist dein Nervensystem?",
+   "ordner": "2026-12-02_TX03_neu",
+   "folien": 5,
+   "caption_tiktok": "sicher, kampf oder erstarrung. wo bist du gerade ehrlich gesagt? #nervensystem #polyvagal #stress #selbstregulation #mentalegesundheit",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": ""
+  }
+ ]
+}

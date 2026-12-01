@@ -1,0 +1,50 @@
+{
+ "N01_Stress_oder_Burnout": {
+  "caption": "stress oder burnout? die meisten verwechseln das und machen dann genau das falsche #burnout #stress #nervensystem #erschöpfung #mentalegesundheit",
+  "title": "Stress oder Burnout?",
+  "cover": ["schreibtisch.jpg", "STRESS ODER BURNOUT?", "Der Unterschied, den dir keiner erklärt."],
+  "slides": [
+   {"title": "Stress = zu viel", "body": "Du bist überdreht, gereizt, schläfst schlecht.\n\nAber: **Du willst noch.** Fällt der Druck weg, kommst du wieder hoch."},
+   {"title": "Burnout = zu wenig", "body": "Du bist nicht müde. **Du bist leer.**\n\nDinge, die dir früher Spaß gemacht haben, sind dir egal. Und Urlaub hilft nicht mehr."},
+   {"title": "Was im Körper passiert", "body": "Bei Stress klemmt das **Gaspedal**. Bei Burnout ist der **Motor abgesoffen**: Dein Nervensystem schaltet in Erstarrung.", "img": "WIKI_Polyvagal_Theory.png", "img_h": 760, "note": "Grafik: Polyvagal-Theorie, Wikimedia Commons, CC BY-SA 4.0"},
+   {"title": "Was dann hilft", "body": "**Bei Stress:** runterfahren. Atmung, Bewegung, Pausen.\n\n**Bei Burnout:** erst Sicherheit, dann winzige Schritte. Nicht noch mehr Disziplin.\n\nBei Verdacht auf Burnout: lass dich ärztlich durchchecken."}
+  ],
+  "cta": ["kakao.jpg", "Du erkennst dich wieder?"]
+ },
+ "N02_Anzeichen_Dauerstress": {
+  "caption": "nummer 4 hält fast jeder für normal. wie viele hast du? #nervensystem #dauerstress #stress #anspannung #mentalegesundheit",
+  "title": "7 Anzeichen für Dauerstress",
+  "cover": ["bett.jpg", "7 ANZEICHEN, DASS DEIN NERVENSYSTEM IM DAUERSTRESS IST", "Nr. 4 hält fast jeder für normal."],
+  "slides": [
+   {"title": "1 und 2", "body": "**1** Du wachst müde auf, obwohl du 8 Stunden geschlafen hast.\n\n**2** Kleine Geräusche lassen dich zusammenzucken."},
+   {"title": "3 und 4", "body": "**3** Kiefer fest, Schultern hoch. Und du merkst es nicht mal.\n\n**4** Du kannst nicht einfach nur dasitzen, ohne zum Handy zu greifen."},
+   {"title": "5 und 6", "body": "**5** Abends bist du leer. Aber im Bett springt der Kopf an.\n\n**6** Kleinigkeiten bringen dich auf 180. Oder zum Weinen."},
+   {"title": "7 und warum", "body": "**7** Dein Bauch reagiert auf alles.\n\nDas ist keine Schwäche. Deine Stressachse bekommt nie Entwarnung.", "img": "WIKI_HPA_axis_Hypothalamus_Pituitary_and_Adrenal_cortex_Axis.png", "img_h": 640, "note": "Grafik: HPA-Achse, Biolinkage Project, Wikimedia Commons, CC BY-SA 4.0"}
+  ],
+  "cta": ["kakao.jpg", "Wie viele waren es bei dir?"]
+ },
+ "N03_Toleranzfenster": {
+  "caption": "warum dich manchmal schon eine mail komplett aus der bahn wirft #nervensystem #toleranzfenster #stress #trauma #selbstregulation",
+  "title": "Warum dich Kleinigkeiten aus der Bahn werfen",
+  "cover": ["sonnenaufgang.jpg", "WARUM DICH KLEINIGKEITEN AUS DER BAHN WERFEN", "Es liegt an einem Fenster in deinem Nervensystem."],
+  "slides": [
+   {"title": "Das Toleranzfenster", "body": "In diesem Bereich kannst du Stress **fühlen** und trotzdem **klar denken**.", "img": "WIKI_Window_of_Tolerance.png", "img_h": 900, "note": "Grafik: Window of Tolerance, Wikimedia Commons, CC BY-SA 4.0"},
+   {"title": "Darüber und darunter", "body": "**Darüber:** Übererregung. Panik, Wut, Gedankenrasen.\n\n**Darunter:** Untererregung. Leer, taub, abgeschaltet."},
+   {"title": "Bei Dauerstress wird es eng", "body": "Das Fenster schrumpft. Dann reicht eine Mail, ein Ton, ein Blick. Und du bist raus.\n\n**Du bist nicht zu empfindlich. Dein Fenster ist zu klein.**"},
+   {"title": "Die gute Nachricht", "body": "Das Fenster lässt sich wieder weiten.\n\nNicht mit Wegdrücken. Sondern mit **kleinen Dosen**, die du aushältst: Atmung, Bewegung, Gefühle zulassen."}
+  ],
+  "cta": ["kakao.jpg", "Willst du dein Fenster weiten?"]
+ },
+ "N04_Immer_der_Starke": {
+  "caption": "vielleicht erkennst du dich wieder. schick es jemandem, der immer für alle da ist #innerearbeit #muster #selbstwert #peoplepleasing #nervensystem",
+  "title": "Wenn du immer der Starke warst",
+  "cover": ["balkon.jpg", "WENN DU IMMER DER STARKE WARST", "Vielleicht erkennst du dich wieder."],
+  "slides": [
+   {"title": "Du fragst nie um Hilfe", "body": "Weil du niemandem zur Last fallen willst.\n\nUnd weil es sich sicherer anfühlt, alles allein zu machen."},
+   {"title": "Du spürst jede Stimmung", "body": "Du merkst sofort, wenn jemand schlechte Laune hat.\n\nUnd fühlst dich **verantwortlich**, es wieder gut zu machen."},
+   {"title": "Pausen fühlen sich falsch an", "body": "Als hättest du sie dir nicht verdient.\n\nAlle sagen: **Du hast doch alles im Griff.** Innerlich bist du müde."},
+   {"title": "Das ist kein Charakter", "body": "Das ist ein **Muster**, das du früh gelernt hast. Stark sein hat dich geschützt.\n\nHeute kostet es dich Kraft. **Und Muster kann man verlernen.**"}
+  ],
+  "cta": ["kakao.jpg", "Das bist du?"]
+ }
+}
