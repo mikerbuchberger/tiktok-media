@@ -1,0 +1,50 @@
+{
+ "N05_Ruhe_oder_Erstarrung": {
+  "caption": "ruhig ist nicht gleich entspannt. bei vielen ist es eigentlich erstarrung #nervensystem #erschöpfung #stress #selbstregulation #mentalegesundheit",
+  "title": "Entspannt oder nur abgeschaltet?",
+  "cover": ["wiese.jpg", "ENTSPANNT ODER NUR ABGESCHALTET?", "Der Unterschied fühlt sich von außen gleich an."],
+  "slides": [
+   {"title": "Echte Entspannung", "body": "Du bist ruhig **und wach**.\n\nDu kannst lachen, zuhören, spüren. Dein Atem fließt von selbst."},
+   {"title": "Abgeschaltet", "body": "Du bist ruhig, aber **leer**.\n\nStundenlang aufs Handy starren. Nichts fühlen. Keine Energie, irgendwas anzufangen."},
+   {"title": "Was im Körper passiert", "body": "Abschalten ist ein **Schutzmodus**. Wenn zu lange zu viel war, zieht dein Nervensystem die Notbremse.\n\nDas ist keine Faulheit."},
+   {"title": "Der Weg zurück", "body": "Nicht sofort runterfahren, sondern **sanft hochholen**: aufstehen, strecken, kaltes Wasser ins Gesicht, jemanden anrufen.\n\nErst Bewegung, dann Ruhe."}
+  ],
+  "cta": ["kakao.jpg", "Kennst du beide Zustände?"]
+ },
+ "N06_Anzeichen_flache_Atmung": {
+  "caption": "nummer 3 machen fast alle am schreibtisch. wie atmest du gerade? #atmung #zwerchfell #nervensystem #stress #atemübung",
+  "title": "6 Anzeichen, dass du zu flach atmest",
+  "cover": ["schreibtisch.jpg", "6 ANZEICHEN, DASS DU ZU FLACH ATMEST", "Nr. 3 machen fast alle am Schreibtisch."],
+  "slides": [
+   {"title": "1 und 2", "body": "**1** Beim Einatmen hebt sich zuerst die Brust, nicht der Bauch.\n\n**2** Du seufzt oft tief, ohne es zu merken."},
+   {"title": "3 und 4", "body": "**3** Du hältst beim Konzentrieren die Luft an.\n\n**4** Nacken und Schultern sind ständig fest."},
+   {"title": "5 und 6", "body": "**5** Du gähnst viel, obwohl du nicht müde bist.\n\n**6** Ein Druck- oder Engegefühl im Brustkorb bei Stress."},
+   {"title": "Warum das zählt", "body": "Dein **Zwerchfell** ist dein wichtigster Atemmuskel. Arbeitet es zu wenig, übernehmen Nacken und Schultern.\n\nLangsames Ausatmen signalisiert deinem Körper: **Entwarnung.**\n\nBei anhaltender Atemnot oder Brustschmerz: ärztlich abklären."}
+  ],
+  "cta": ["kakao.jpg", "Wie viele waren es bei dir?"]
+ },
+ "N07_Vagusnerv_Fakt": {
+  "caption": "dein vagusnerv entscheidet mit, ob du dich sicher fühlst. und du kannst ihn ansprechen #vagusnerv #nervensystem #polyvagal #selbstregulation #stress",
+  "title": "Dein Vagusnerv kennt 3 Zustände",
+  "cover": ["sonnenaufgang.jpg", "DEIN VAGUSNERV KENNT 3 ZUSTÄNDE", "Und du kannst lernen, zwischen ihnen zu wechseln."],
+  "slides": [
+   {"title": "Ein Körper-Fakt", "body": "Der **Vagusnerv** zieht vom Hirnstamm bis in den Bauch. Er verbindet Herz, Lunge und Verdauung mit deinem Gehirn.\n\nEin Großteil seiner Fasern meldet **vom Körper nach oben**."},
+   {"title": "Sicher, Kampf, Erstarrung", "body": "Nach der Polyvagal-Theorie wechselt dein Nervensystem zwischen **drei Zuständen**.", "img": "WIKI_Polyvagal_theory_vagal.png", "img_h": 620, "note": "Grafik: Polyvagal-Theorie, Wikimedia Commons, CC BY-SA 4.0"},
+   {"title": "Was du davon merkst", "body": "**Sicher:** offen, verbunden, neugierig.\n\n**Kampf/Flucht:** Herzrasen, Unruhe, Gereiztheit.\n\n**Erstarrung:** leer, taub, wie hinter Glas."},
+   {"title": "Sanft ansprechen", "body": "**Lange ausatmen.** Summen. Ein warmer Blickkontakt. Langsame Bewegung.\n\nKein Hack, der alles löst. Aber kleine Signale von Sicherheit, die sich summieren."}
+  ],
+  "cta": ["kakao.jpg", "Wo bist du gerade?"]
+ },
+ "N08_Ruhig_aussen_Sturm_innen": {
+  "caption": "vielleicht erkennst du dich wieder. schick es jemandem, der immer gefasst wirkt #innerearbeit #nervensystem #trauma #muster #anspannung",
+  "title": "Außen ruhig, innen Sturm",
+  "cover": ["balkon.jpg", "AUSSEN RUHIG, INNEN STURM", "Vielleicht erkennst du dich wieder."],
+  "slides": [
+   {"title": "Alle halten dich für gelassen", "body": "Du bleibst sachlich, wenn andere ausrasten.\n\nAber dein Herz rast. Und **niemand merkt es.**"},
+   {"title": "Dein Körper hält es fest", "body": "Fester Kiefer. Flacher Atem. Ein Knoten im Bauch.\n\nGefühle, die keinen Platz hatten, **bleiben im Körper.**"},
+   {"title": "Abends kommt alles hoch", "body": "Sobald es still wird, fängt der Kopf an.\n\nDu bist erschöpft, obwohl du den ganzen Tag **nur ruhig geblieben** bist."},
+   {"title": "Das ist ein Muster", "body": "Früh gelernt: **Gefühle zeigen ist nicht sicher.**\n\nDein Nervensystem hat dich damit geschützt. Heute darfst du lernen, Spannung wieder **rauszulassen**."}
+  ],
+  "cta": ["kakao.jpg", "Du erkennst dich wieder?"]
+ }
+}
