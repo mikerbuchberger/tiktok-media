@@ -1,0 +1,50 @@
+{
+ "N09_Dehnen_oder_Faszien": {
+  "caption": "du dehnst und dehnst und es bleibt fest? vielleicht liegt es nicht am muskel #faszien #verspannung #nervensystem #nacken #körperarbeit",
+  "title": "Muskel dehnen oder Faszien lösen?",
+  "cover": ["schreibtisch.jpg", "MUSKEL DEHNEN ODER FASZIEN LÖSEN?", "Warum Dehnen allein oft nicht reicht."],
+  "slides": [
+   {"title": "Muskel dehnen", "body": "Kurz, gezielt, oft mit Zug.\n\nHilft, wenn ein Muskel **verkürzt** ist. Fühlt sich danach meist direkt lockerer an."},
+   {"title": "Faszien lösen", "body": "Langsam, mit Druck und Zeit. Faszien umhüllen **jeden Muskel** wie ein Netz.\n\nSie reagieren auf **Wärme, Bewegung und Ruhe**, nicht auf Kraft."},
+   {"title": "Das Nervensystem spielt mit", "body": "Faszien sind **dicht mit Nervenenden** durchzogen.\n\nWenn dein System im Alarm ist, bleibt auch das Gewebe oft auf Spannung. Dann hilft **kein Ziehen**, sondern Sicherheit."},
+   {"title": "Probier es so", "body": "Ein Ball unter die Fußsohle oder an den Schulterrand. **90 Sekunden** sanft halten. Dabei lang ausatmen.\n\nBei Schmerzen, die bleiben: ärztlich abklären."}
+  ],
+  "cta": ["kakao.jpg", "Wo sitzt deine Spannung?"]
+ },
+ "N10_Anzeichen_Koerper_erinnert": {
+  "caption": "dein kopf hat es abgehakt. dein körper vielleicht noch nicht #traumaimkörper #nervensystem #körpergedächtnis #heilung #innerearbeit",
+  "title": "5 Anzeichen, dass dein Körper sich noch erinnert",
+  "cover": ["bett.jpg", "5 ANZEICHEN, DASS DEIN KÖRPER SICH NOCH ERINNERT", "Auch wenn dein Kopf längst abgeschlossen hat."],
+  "slides": [
+   {"title": "1 und 2", "body": "**1** Du schreckst bei lauten Geräuschen stärker zusammen als andere.\n\n**2** Bestimmte Gerüche, Orte oder Tonlagen machen dich unruhig, ohne dass du weißt warum."},
+   {"title": "3 und 4", "body": "**3** Echte Ruhe fühlt sich ungewohnt oder sogar unsicher an.\n\n**4** Du spürst bestimmte Körperstellen kaum oder gar nicht."},
+   {"title": "5", "body": "**5** Bei Nähe spannst du dich an, obwohl du sie dir wünschst.\n\nDas sind **keine Diagnosen**. Aber Hinweise, dass dein Nervensystem noch **vorsichtig** ist."},
+   {"title": "Was hilft", "body": "Nicht alles auf einmal aufarbeiten. Erst **Sicherheit im Körper** aufbauen: spüren, wo du stehst, langsam atmen, Pausen erlauben.\n\nBei starken Belastungen: Begleitung durch Therapie suchen."}
+  ],
+  "cta": ["kakao.jpg", "Erkennst du eins davon?"]
+ },
+ "N11_Stressachse_Fakt": {
+  "caption": "müde aber wach im bett? so hängt deine stressachse damit zusammen #cortisol #stress #schlaf #nervensystem #stressachse",
+  "title": "Warum du nach Stress nicht abschalten kannst",
+  "cover": ["sonnenaufgang.jpg", "WARUM DU NACH STRESS NICHT ABSCHALTEN KANNST", "Ein Körper-Fakt über deine Stressachse."],
+  "slides": [
+   {"title": "Ein Körper-Fakt", "body": "Bei Stress startet im Gehirn eine Kette: **Hypothalamus, Hypophyse, Nebenniere.**\n\nAm Ende steht **Cortisol**. Es macht dich wach und leistungsbereit."},
+   {"title": "Die Stressachse", "body": "Normalerweise bremst sich die Kette **selbst wieder ab**.", "img": "WIKI_HPA_axis_Hypothalamus_Pituitary_and_Adrenal_cortex_Axis.png", "img_h": 620, "note": "Grafik: HPA-Achse, Biolinkage Project, Wikimedia Commons, CC BY-SA 4.0"},
+   {"title": "Wenn die Bremse hakt", "body": "Bei Dauerstress kann dieser Ablauf **aus dem Takt** geraten.\n\nDann bist du abends erschöpft, aber innerlich noch **auf Sendung**."},
+   {"title": "Dem Körper Entwarnung geben", "body": "Den Stress **durch Bewegung** zu Ende bringen: ein kurzer Spaziergang, ausschütteln, lang ausatmen.\n\nUnd abends Licht runter, Bildschirm weg."}
+  ],
+  "cta": ["kakao.jpg", "Wie schläfst du nach stressigen Tagen?"]
+ },
+ "N12_Nein_sagen": {
+  "caption": "vielleicht erkennst du dich wieder. schick es jemandem, der immer für alle da ist #peoplepleasing #nervensystem #muster #grenzen #innerearbeit",
+  "title": "Du sagst Ja, bevor du nachdenkst",
+  "cover": ["wald.jpg", "DU SAGST JA, BEVOR DU NACHDENKST", "Vielleicht erkennst du dich wieder."],
+  "slides": [
+   {"title": "Das Ja kommt automatisch", "body": "Jemand fragt, und dein **Ja** ist schon draußen.\n\nErst später merkst du: Eigentlich wolltest du **nicht**."},
+   {"title": "Ein Nein fühlt sich gefährlich an", "body": "Herzklopfen. Enge im Hals. Der Gedanke: **Dann mag mich keiner mehr.**\n\nDas ist kein Charakterfehler."},
+   {"title": "Ein Schutzmuster", "body": "Für viele war es früh **sicherer, es allen recht zu machen**.\n\nDein Nervensystem hat gelernt: Anpassung schützt vor Konflikt."},
+   {"title": "Klein anfangen", "body": "Statt sofort Ja: **„Ich melde mich gleich.“**\n\nDrei Atemzüge. Spüren, was dein Körper sagt. Dann entscheiden."}
+  ],
+  "cta": ["kakao.jpg", "Wann hast du zuletzt Nein gesagt?"]
+ }
+}
