@@ -1,0 +1,204 @@
+{
+ "N15_Nachdenken_oder_Grübeln": {
+  "title": "Nachdenken oder Grübeln?",
+  "caption": "ich dachte echt jahrelang ich bin halt ein nachdenklicher mensch. war aber grübeln 🙃 kennst du das nachts? #grübeln #gedankenkarussell #nervensystem #innerearbeit #overthinking",
+  "cover": {
+   "art": {"type": "vs", "left": {"icon": "light_bulb", "label": "Nachdenken"}, "right": {"icon": "cyclone", "label": "Grübeln"}},
+   "hook": "Du denkst, du **denkst nach.** In Wahrheit drehst du dich im Kreis.",
+   "sub": "So erkennst du den Unterschied."
+  },
+  "slides": [
+   {
+    "icon": "thinking_face",
+    "title": "Ich hab das lange verwechselt",
+    "body": "Ich hab mich immer für einen sehr reflektierten Menschen gehalten. Abends im Bett alles nochmal durchgehen, jedes Gespräch analysieren, jede Entscheidung dreimal abwägen.\n\nFühlt sich produktiv an. Ist es aber oft nicht.\n\nIrgendwann hab ich gemerkt: **Ich komme nie irgendwo an.** Ich bin danach nicht klarer, sondern nur müder."
+   },
+   {
+    "typ": "vergleich",
+    "title": "Der Unterschied auf einen Blick",
+    "links": {"icon": "light_bulb", "label": "Nachdenken"},
+    "rechts": {"icon": "cyclone", "label": "Grübeln"},
+    "zeilen": [
+     ["Hat ein **Ziel**: eine Lösung oder Entscheidung", "Dreht sich um **dieselbe Frage**, immer wieder"],
+     ["Endet irgendwann, auch mal mit „reicht jetzt“", "Hat **kein Ende**, nur Pausen"],
+     ["Du fühlst dich danach **leichter**", "Du fühlst dich danach **schwerer**"],
+     ["Geht um: Was mache ich jetzt?", "Geht um: Warum ist das passiert? Was, wenn …?"]
+    ]
+   },
+   {
+    "icon": "anatomical_heart",
+    "title": "Grübeln ist oft ein Körperthema",
+    "body": "Das hat mich echt überrascht. Grübeln passiert ganz oft dann, wenn dein Nervensystem **unter Strom** steht.\n\nDein Körper meldet: Irgendwas stimmt nicht. Und dein Kopf sucht dann verzweifelt den Grund, um das Gefühl wegzumachen.\n\nNur findet er keinen. Weil das Problem nicht im Kopf sitzt, sondern in der **Anspannung im Körper.**"
+   },
+   {
+    "typ": "liste",
+    "title": "Daran merkst du, dass du grübelst",
+    "items": [
+     ["thought_balloon", "Du gehst ein Gespräch **zum fünften Mal** im Kopf durch"],
+     ["bed", "Du liegst wach und **planst Szenarien**, die nie passieren"],
+     ["grimacing_face", "Dein Kiefer oder Bauch ist dabei **angespannt**"],
+     ["low_battery", "Du bist danach **erschöpft**, aber nicht schlauer"]
+    ]
+   },
+   {
+    "icon": "footprints",
+    "title": "Was mir rausgeholfen hat",
+    "body": "Nicht noch mehr denken. Sondern **raus in den Körper.**\n\nWenn ich merke, dass ich grüble, stehe ich auf. Ein paar Minuten gehen, Füße spüren, lang ausatmen. Manchmal einfach kaltes Wasser über die Hände.\n\nKlingt simpel. Aber sobald dein Körper sich etwas sicherer fühlt, wird es auch im Kopf **leiser.** Ich sag mir dann: Ich denk morgen früh darüber nach. Und meistens ist es dann nur noch halb so groß."
+   }
+  ],
+  "cta": {
+   "foto": "bett.jpg",
+   "frage": "Grübelst du auch am liebsten **nachts?**"
+  }
+ },
+ "N16_Anzeichen_Koerper_Alarm": {
+  "title": "5 Anzeichen, dass dein Körper noch im Alarm von früher steckt",
+  "caption": "nummer 4 hab ich ewig für normal gehalten. welche davon kennst du? #traumaheilung #nervensystem #körpergedächtnis #anspannung #innerearbeit",
+  "cover": {
+   "art": {"type": "icons", "icons": ["warning", "anatomical_heart", "shield"]},
+   "hook": "5 Anzeichen, dass dein Körper noch im **Alarm von früher** steckt.",
+   "sub": "Auch wenn heute eigentlich alles okay ist."
+  },
+  "slides": [
+   {
+    "icon": "brain",
+    "title": "Was ich damit meine",
+    "body": "Dein Nervensystem lernt aus allem, was du erlebt hast. Wenn es früher oft unsicher, laut oder unberechenbar war, hat es gelernt: **Lieber immer ein bisschen wachsam bleiben.**\n\nDas Problem: Es merkt nicht automatisch, dass die Zeit vorbei ist.\n\nDann reagiert dein Körper heute noch so, als wäre es damals. Nicht weil mit dir was falsch ist, sondern weil er dich **schützen** will."
+   },
+   {
+    "typ": "liste",
+    "title": "Die ersten drei Anzeichen",
+    "items": [
+     ["bell", "**Du erschrickst schnell.** Eine Tür knallt, jemand spricht dich von hinten an, und dein Herz rast sofort."],
+     ["eyes", "**Du scannst Räume.** Du merkst sofort, wenn die Stimmung kippt, oft bevor die anderen es selbst wissen."],
+     ["sleeping_face", "**Du schläfst nie richtig tief.** Selbst nach acht Stunden fühlst du dich nicht erholt."]
+    ]
+   },
+   {
+    "typ": "liste",
+    "title": "Und diese zwei kennen viele",
+    "items": [
+     ["locked", "**Dein Körper ist dauernd leicht angespannt.** Schultern hoch, Bauch fest, Kiefer zu. Und du merkst es erst, wenn jemand dich darauf anspricht."],
+     ["person_running", "**Ruhe fühlt sich komisch an.** Sobald nichts zu tun ist, wirst du unruhig und suchst dir sofort die nächste Beschäftigung."]
+    ]
+   },
+   {
+    "icon": "mending_heart",
+    "title": "Ganz wichtig dazu",
+    "body": "Das ist **keine Diagnose.** Diese Dinge können viele Gründe haben, und wenn dich etwas stark belastet, hol dir bitte professionelle Hilfe.\n\nAber ich hab bei mir und bei vielen Klienten gesehen: Oft steckt dahinter einfach ein Körper, der nie gelernt hat, dass er **jetzt sicher** ist.\n\nUnd das kann er nachlernen. Langsam, aber es geht."
+   },
+   {
+    "icon": "seedling",
+    "title": "Ein erster kleiner Schritt",
+    "body": "Probier mal **Orientierung**: Schau dich ganz langsam im Raum um. Lass deine Augen wandern und bleib an etwas hängen, das du angenehm findest.\n\nDann sag dir innerlich: Ich bin hier. Heute. Es ist gerade okay.\n\nKlingt fast zu einfach. Aber genau so bekommt dein Nervensystem die Info, dass es die Schultern **ein kleines bisschen** sinken lassen darf."
+   }
+  ],
+  "cta": {
+   "foto": "balkon.jpg",
+   "frage": "Welches Anzeichen kennst du **am besten?**"
+  }
+ },
+ "N17_Vagusnerv_hoert_zu": {
+  "title": "Dein Vagusnerv hört mehr zu, als er redet",
+  "caption": "das hat für mich echt viel erklärt. darum funktioniert atmen besser als sich gut zureden #vagusnerv #nervensystem #körperwissen #atmung #selbstregulation",
+  "cover": {
+   "art": {"type": "diagramm", "name": "balken", "items": [["Körper zum Gehirn", 80], ["Gehirn zum Körper", 20]], "quelle": "Ca.-Werte, Quelle: Berthoud & Neuhuber, 2000"},
+   "hook": "Rund **80 %** deines Vagusnervs melden nach oben. Nicht nach unten.",
+   "sub": "Und das ändert, wie du runterkommst."
+  },
+  "slides": [
+   {
+    "icon": "ear",
+    "title": "Was das eigentlich bedeutet",
+    "body": "Der Vagusnerv ist der längste Hirnnerv. Er läuft vom Hirnstamm runter zu Herz, Lunge und Bauch.\n\nUnd jetzt das Spannende: Der allergrößte Teil seiner Fasern bringt Infos **vom Körper zum Gehirn.** Nur ein kleiner Teil geht andersrum.\n\nDein Gehirn hört also ständig zu, wie es deinem Körper geht.",
+    "quelle": "Quelle: Berthoud & Neuhuber, Auton Neurosci 2000"
+   },
+   {
+    "typ": "vergleich",
+    "title": "Warum das so wichtig ist",
+    "links": {"icon": "thought_balloon", "label": "Von oben"},
+    "rechts": {"icon": "lungs", "label": "Von unten"},
+    "zeilen": [
+     ["Dir sagen: **Beruhig dich doch mal**", "**Langsam ausatmen**, länger als ein"],
+     ["Positiv denken, obwohl alles rast", "Schultern sinken lassen, Kiefer locker"],
+     ["Kommt oft **nicht an**", "Dein Körper meldet: **Alles okay hier**"]
+    ]
+   },
+   {
+    "icon": "light_bulb",
+    "title": "Darum klappt gut zureden oft nicht",
+    "body": "Ich hab früher immer versucht, mich mit dem Kopf zu beruhigen. Ist doch nicht schlimm, reiß dich zusammen und so.\n\nHat nie richtig funktioniert. Und jetzt verstehe ich auch warum.\n\nDein Gehirn glaubt dem **Körper** mehr als deinen Gedanken. Wenn dein Herz rast und dein Atem flach ist, hilft der schönste Satz wenig."
+   },
+   {
+    "typ": "liste",
+    "title": "Signale, die oben ankommen",
+    "items": [
+     ["lungs", "**Lange Ausatmung**, z. B. 4 Sekunden ein, 6 bis 8 Sekunden aus"],
+     ["speech_balloon", "**Summen oder tief brummen**, das vibriert im Hals und Brustkorb"],
+     ["people_hugging", "**Warme Berührung**, eine Hand auf Brust oder Bauch legen"],
+     ["face_exhaling", "**Weiches Gesicht**, Stirn und Kiefer bewusst entspannen"]
+    ]
+   },
+   {
+    "icon": "compass",
+    "title": "Mein Fazit",
+    "body": "Ich bin kein Fan von „Hack deinen Vagusnerv in 30 Sekunden“. So einfach ist es nicht, und jeder Körper reagiert anders.\n\nAber das Prinzip hat mir viel gebracht: **Erst den Körper beruhigen, dann den Kopf.**\n\nNicht andersrum. Dein Körper schickt die Nachricht nach oben, ob du sicher bist. Also gib ihm eine gute."
+   }
+  ],
+  "cta": {
+   "foto": "schreibtisch.jpg",
+   "frage": "Hättest du das **gewusst?**"
+  }
+ },
+ "N18_Nicht_nichts_tun": {
+  "title": "Wenn du einfach nicht nichts tun kannst",
+  "caption": "falls du am sonntag schon an montag denkst und dich auf der couch schuldig fühlst. das ist für dich #innerearbeit #nervensystem #muster #leistungsdruck #pause",
+  "cover": {
+   "art": {"type": "icons", "icons": ["couch_and_lamp", "high_voltage", "hourglass_not_done"]},
+   "hook": "Du kannst einfach **nicht nichts tun?** Vielleicht erkennst du dich wieder.",
+   "sub": "Bei mir war das jahrelang so."
+  },
+  "slides": [
+   {
+    "icon": "couch_and_lamp",
+    "title": "Sonntag auf der Couch",
+    "body": "Du hast endlich mal frei. Nichts geplant. Eigentlich perfekt.\n\nUnd nach zehn Minuten wirst du **unruhig.** Du räumst noch schnell die Küche auf, checkst Mails, fängst ein Projekt an.\n\nUnd wenn du doch liegen bleibst, ist da dieses **schlechte Gewissen.** Als würdest du gerade etwas falsch machen."
+   },
+   {
+    "typ": "liste",
+    "title": "Kommt dir das bekannt vor?",
+    "items": [
+     ["mobile_phone", "Du greifst sofort zum **Handy**, sobald kurz nichts los ist"],
+     ["spiral_notepad", "Deine **To-do-Liste** wird nie kürzer, weil du immer was nachschiebst"],
+     ["sun_behind_cloud", "Im **Urlaub** brauchst du Tage, bis du überhaupt ankommst"],
+     ["weary_face", "Wenn du krank bist, fühlst du dich eher **schuldig** als erschöpft"]
+    ]
+   },
+   {
+    "icon": "child",
+    "title": "Woher das oft kommt",
+    "body": "Bei mir war es so: Ich hab früh gelernt, dass ich **etwas leisten** muss, um okay zu sein. Ruhe gab es erst, wenn alles erledigt war. Und erledigt war nie alles.\n\nDein Nervensystem hat sich das gemerkt. Für es heißt Pause: **Gefahr.** Du könntest nicht genug sein.\n\nDarum fühlt sich Ruhe nicht nach Erholung an, sondern nach Alarm."
+   },
+   {
+    "typ": "vergleich",
+    "title": "Was ich heute anders sehe",
+    "links": {"icon": "stopwatch", "label": "Früher"},
+    "rechts": {"icon": "herb", "label": "Heute"},
+    "zeilen": [
+     ["Pause muss ich mir **verdienen**", "Pause ist **Teil** der Arbeit"],
+     ["Ruhe = verschwendete Zeit", "Ruhe = mein Körper **lädt auf**"],
+     ["Unruhe heißt: Mach weiter", "Unruhe heißt: Da ist **Alarm**, kein Auftrag"]
+    ]
+   },
+   {
+    "icon": "turtle",
+    "title": "Klein anfangen",
+    "body": "Nicht gleich einen ganzen Tag nichts tun wollen. Das hält dein System noch nicht aus.\n\nFang mit **fünf Minuten** an. Hinsetzen, aus dem Fenster schauen, nichts erreichen müssen. Wenn die Unruhe kommt, sie einfach bemerken: Aha, da ist sie wieder.\n\nUnd dann ausatmen und **sitzen bleiben.** Jedes Mal lernt dein Körper ein bisschen mehr, dass Pause nicht gefährlich ist."
+   }
+  ],
+  "cta": {
+   "foto": "selfie.jpg",
+   "frage": "Kannst du gut **Pause machen?** Sei ehrlich."
+  }
+ }
+}
