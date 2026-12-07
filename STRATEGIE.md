@@ -1,0 +1,19 @@
+# Strategie TikTok + Facebook (lebendes Dokument)
+
+Ziel: Reichweite, die zu Kunden wird (Erstgespräch, Gruppe, Kurs, Workbook/Check).
+Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei vor jedem Bauen.
+
+## Aktuelle Regeln (gelten, bis die Auswertung etwas anderes ergibt)
+- Folienposts: Folie 1 Grafik + Hook, nie ein Foto von Mike; Icons/Grafiken auf jeder Folie; lockerer, ausführlicher Freundes-Ton.
+- Facebook: täglich 1 Textpost im X-Look als 6-Sek-Loop (dort lief früher ein Textpost mit ca. 500 neuen Followern).
+- Schwelle: Hat ein Format nach 3–4 Posts im Schnitt unter 300 Aufrufe (TikTok) → Format ändern, nicht nur das Thema.
+
+## Läuft gerade (Tests)
+- 07.12.2026: Folien v2 (Grafik-Cover, Listen, Gegenüberstellungen) gestartet.
+- 07.12.2026: Facebook-X-Textposts gestartet, direkt über Meta Business Suite statt Metricool.
+
+## Learnings (neueste oben, mit Zahlen)
+- (noch leer, die erste Auswertung trägt hier ein)
+
+## Ideen-Backlog aus Konkurrenz/Outlier-Recherche
+- (noch leer)
