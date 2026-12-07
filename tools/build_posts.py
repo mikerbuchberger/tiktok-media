@@ -1,149 +1,374 @@
-"""Baut TikTok-Folienposts (1080x1920) im neuen Muster:
-Folie 1 = eigenes Foto + Headline, Mitte = Creme-Folien (optional Grafik), letzte = Foto + Workbook-CTA."""
-import json, os, sys, textwrap
+"""Folienposts v2 (ab 07.12.2026) – 1080x1920 für TikTok-Fotomodus + Facebook.
+
+Regeln (Mike):
+- Folie 1 = GRAFIK + Hook, nie ein Foto von Mike.
+- Jede Inhaltsfolie hat ein kleines Bild/Icon oder eine Grafik, außer der Platz wird
+  für Listen, Tabellen oder Gegenüberstellungen gebraucht (die haben dann Icons in den Zeilen).
+- Ton: locker, menschlich, ausführlich – als würde Mike es einem Freund erklären.
+- Letzte Folie = Foto von Mike + CTA (Workbook/Check, "Link in meinem Profil"). Keine Domain.
+
+Aufruf: python3 tools/build_posts.py tools/specs_X.json <datum>
+Spec-Beispiel: tools/specs_v2_beispiel.json
+Folientypen: text, liste, vergleich, diagramm, bild
+Cover-Grafik ("art"): vs, icons, diagramm, bild
+Diagramme: toleranzfenster, stresskurve, zustaende, balken
+Icons: Dateiname ohne .png aus tools/icons (Fluent 3D Emoji, MIT).
+"""
+import json, os, sys, pathlib, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H = 1080, 1920
-CREAM = (250, 243, 233)
-DARK = (22, 22, 22)
-GREY = (95, 95, 95)
-ACC = (176, 58, 46)
-import pathlib
+BG = (250, 245, 238)
+CARD = (255, 255, 255)
+DARK = (24, 24, 24)
+GREY = (70, 70, 70)
+LIGHT = (140, 140, 140)
+ACC = (196, 84, 52)      # Terrakotta
+GREEN = (86, 150, 110)
+BLUE = (88, 128, 186)
+ORANGE = (226, 140, 60)
+RED = (205, 80, 70)
 HERE = pathlib.Path(__file__).resolve().parent
-FD = str(HERE / 'fonts') + '/'
-BEBAS = FD + 'BebasNeue-Regular.ttf'
-INTER = FD + 'Inter-Medium.otf'
-INTERB = FD + 'Inter-Bold.otf'
-FR = str(HERE / 'frames') + '/'
-GR = str(HERE / 'grafiken') + '/'
+FD = HERE / 'fonts'
+P = {k: str(FD / f'Poppins-{k}.ttf') for k in ['Regular', 'Medium', 'SemiBold', 'Bold', 'ExtraBold']}
+ICONS, FR, GR = HERE / 'icons', HERE / 'frames', HERE / 'grafiken'
+X0 = 80                    # linker Rand
+TW = W - 2 * X0            # Textbreite
+TOP, BOTTOM = 170, 1560    # sichere Zone (TikTok-UI unten/rechts)
 
 
-def F(p, s):
-    return ImageFont.truetype(p, s)
+def F(w, s):
+    return ImageFont.truetype(P[w], s)
 
 
-def wrap(d, text, font, maxw):
-    out = []
-    for para in text.split('\n'):
-        words, line = para.split(' '), ''
-        for w in words:
-            t = (line + ' ' + w).strip()
-            if d.textlength(t, font=font) <= maxw:
-                line = t
-            else:
-                out.append(line); line = w
-        out.append(line)
+def icon(name, size):
+    im = Image.open(ICONS / f'{name}.png').convert('RGBA')
+    im.thumbnail((size, size), Image.LANCZOS)
+    return im
+
+
+def paste_icon(base, name, x, y, size, shadow=True):
+    ic = icon(name, size)
+    if shadow:
+        sh = Image.new('RGBA', base.size, (0, 0, 0, 0))
+        a = ic.split()[3].point(lambda v: int(v * 0.18))
+        blk = Image.new('RGBA', ic.size, (0, 0, 0, 255)); blk.putalpha(a)
+        sh.paste(blk, (x + 6, y + 14), blk)
+        sh = sh.filter(ImageFilter.GaussianBlur(12))
+        base.alpha_composite(sh)
+    base.alpha_composite(ic, (x, y))
+    return ic.size
+
+
+# ---------- Text ----------
+def tokens(para):
+    """(wort, fett, klebt_an_vorherigem)"""
+    out, prev = [], ''
+    for i, part in enumerate(para.split('**')):
+        for j, w in enumerate(part.split(' ')):
+            if w:
+                glue = j == 0 and i > 0 and out != [] and prev != '' and not prev.endswith(' ')
+                out.append((w, i % 2 == 1, glue))
+        prev = part if part else prev
     return out
 
 
-def rich(d, x, y, text, size, maxw, color=GREY, bold=DARK, lh=1.38):
-    """Text mit **fett**-Markierung, umbrochen."""
-    fr, fb = F(INTER, size), F(INTERB, size)
+def rich(d, x, y, text, size, maxw, color=GREY, bold=DARK, lh=1.42, dry=False, wb='SemiBold', wr='Regular'):
+    fr, fb = F(wr, size), F(wb, size)
+    sp = d.textlength(' ', font=fr)
     for para in text.split('\n'):
-        if para == '':
-            y += int(size * 0.7); continue
-        tokens = []
-        for i, part in enumerate(para.split('**')):
-            for w in part.split(' '):
-                if w: tokens.append((w, i % 2 == 1))
-        merged=[]
-        for w,b in tokens:
-            if merged and w[0] in '.,!?:;)“' :
-                pw,pb=merged[-1]; merged[-1]=(pw,pb); merged.append(('\x00'+w,b))
-            else: merged.append((w,b))
-        tokens=merged
+        if para.strip() == '':
+            y += int(size * 0.75); continue
         line, lw = [], 0
         def flush(line, y):
             cx = x
-            for w, b in line:
+            for k, (w, b, g) in enumerate(line):
                 f = fb if b else fr
-                if w.startswith('\x00'):
-                    w = w[1:]; cx -= d.textlength(' ', font=f)
-                d.text((cx, y), w, font=f, fill=bold if b else color)
-                cx += d.textlength(w + ' ', font=f)
+                if g and k > 0:
+                    cx -= sp
+                if not dry:
+                    d.text((cx, y), w, font=f, fill=bold if b else color)
+                cx += d.textlength(w, font=f) + sp
             return y + int(size * lh)
-        for w, b in tokens:
-            f = fb if b else fr
-            ww = d.textlength(w.lstrip('\x00') + ' ', font=f)
-            if lw + ww > maxw and line:
+        toks = tokens(para)
+        # geklebte Tokens zu Gruppen, damit nicht dazwischen umbrochen wird
+        groups = []
+        for t in toks:
+            if t[2] and groups: groups[-1].append(t)
+            else: groups.append([t])
+        for g in groups:
+            gw = sum(d.textlength(w, font=fb if b else fr) for w, b, _ in g)
+            if line and lw + gw > maxw:
                 y = flush(line, y); line, lw = [], 0
-            line.append((w, b)); lw += ww
-        if line: y = flush(line, y)
+            if not line:
+                g = [(g[0][0], g[0][1], False)] + g[1:]
+            line.extend(g); lw += gw + sp
+        if line:
+            y = flush(line, y)
     return y
 
 
-def cover(photo, title, sub):
-    im = Image.open(FR + photo).convert('RGB').resize((W, H))
-    im = ImageEnhance.Brightness(im).enhance(0.9)
-    grad = Image.new('L', (1, H))
-    for yy in range(H):
-        grad.putpixel((0, yy), int(max(0, (yy - H * 0.35) / (H * 0.65)) ** 1.2 * 225))
-    shade = Image.new('RGB', (W, H), (0, 0, 0))
-    im = Image.composite(shade, im, grad.resize((W, H)))
+def headline(d, x, y, text, size, maxw, color=DARK, weight='Bold', lh=1.15, dry=False):
+    """Headline, **Wort** = Akzentfarbe."""
+    return rich(d, x, y, text, size, maxw, color=color, bold=ACC, lh=lh, dry=dry, wb=weight, wr=weight)
+
+
+def fit(d, text, maxw, maxh, sizes, fn, **kw):
+    for s in sizes:
+        h = fn(d, 0, 0, text, s, maxw, dry=True, **kw)
+        if h <= maxh:
+            return s, h
+    return sizes[-1], fn(d, 0, 0, text, sizes[-1], maxw, dry=True, **kw)
+
+
+def arrow(d, x, yc, col, L=46):
+    d.line([(x, yc), (x + L, yc)], fill=col, width=7)
+    d.polygon([(x + L + 6, yc), (x + L - 14, yc - 16), (x + L - 14, yc + 16)], fill=col)
+
+
+def center(im, lay, y_end):
+    """Inhalt (ab TOP gezeichnet) vertikal in der sicheren Zone zentrieren."""
+    off = max(0, (BOTTOM - y_end) // 2 - 20)
+    im.alpha_composite(lay, (0, off))
+    return im
+
+
+def base():
+    return Image.new('RGBA', (W, H), BG + (255,))
+
+
+def handle(d, light=False):
+    d.text((W - 330, H - 300), '@mikebuchberger', font=F('Medium', 30), fill=(230, 230, 230) if light else LIGHT)
+
+
+def pager(d, i, n):
+    d.text((X0, TOP - 70), f'{i}/{n}', font=F('SemiBold', 30), fill=LIGHT)
+
+
+def card(im, box, r=36, fill=CARD):
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([box[0], box[1] + 10, box[2], box[3] + 10], r, fill=(0, 0, 0, 28))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    ImageDraw.Draw(im).rounded_rectangle(box, r, fill=fill)
+
+
+# ---------- Diagramme (2x gezeichnet, dann verkleinert) ----------
+def diagramm(name, w, h, p=None):
+    p = p or {}
+    S = 2
+    im = Image.new('RGBA', (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f = lambda wt, s: F(wt, s * S)
+    if name == 'toleranzfenster':
+        top, bot = int(h * S * 0.30), int(h * S * 0.68)
+        d.rectangle([0, 0, w * S, top], fill=(RED + (40,)))
+        d.rectangle([0, top, w * S, bot], fill=(GREEN + (55,)))
+        d.rectangle([0, bot, w * S, h * S], fill=(BLUE + (40,)))
+        lab = p.get('labels', ['Übererregung: Panik, Wut, Unruhe', 'Dein Toleranzfenster', 'Untererregung: leer, taub, weg'])
+        d.text((24 * S, 18 * S), lab[0], font=f('SemiBold', 30), fill=RED)
+        d.text((24 * S, top + 14 * S), lab[1], font=f('SemiBold', 30), fill=(50, 110, 70))
+        d.text((24 * S, h * S - 58 * S), lab[2], font=f('SemiBold', 30), fill=BLUE)
+        mid = (top + bot) / 2; pts = []
+        for i in range(0, w * S, 4):
+            t = i / (w * S)
+            amp = (bot - top) * 0.28 if t < 0.62 else (bot - top) * (0.28 + (t - 0.62) * 3.2)
+            pts.append((i, mid - math.sin(t * 16) * amp))
+        d.line(pts, fill=DARK, width=7 * S, joint='curve')
+    elif name == 'stresskurve':
+        ax0, ay0, ax1, ay1 = 30 * S, 30 * S, w * S - 20 * S, h * S - 70 * S
+        d.line([(ax0, ay0), (ax0, ay1), (ax1, ay1)], fill=LIGHT, width=4 * S)
+        lab = p.get('labels', ['gesunder Stress', 'Dauerstress', 'Zeit'])
+        def curve(stay):
+            pts = []
+            for i in range(0, ax1 - ax0, 4):
+                t = i / (ax1 - ax0)
+                v = math.exp(-((t - 0.25) / 0.09) ** 2) if not stay else (math.exp(-((t - 0.25) / 0.09) ** 2) if t < 0.25 else 0.82 + 0.1 * math.sin(t * 30))
+                pts.append((ax0 + i, ay1 - 12 * S - v * (ay1 - ay0 - 40 * S)))
+            return pts
+        d.line(curve(False), fill=GREEN, width=8 * S, joint='curve')
+        d.line(curve(True), fill=RED, width=8 * S, joint='curve')
+        d.text((ax1 - 230 * S, ay1 - 80 * S), lab[0], font=f('SemiBold', 30), fill=GREEN)
+        d.text((ax1 - 230 * S, ay0 + 10 * S), lab[1], font=f('SemiBold', 30), fill=RED)
+        d.text((ax1 - 90 * S, ay1 + 16 * S), lab[2], font=f('Medium', 28), fill=LIGHT)
+    elif name == 'zustaende':
+        lab = p.get('labels', [['Sicher & verbunden', 'ruhig, neugierig, offen'], ['Kampf oder Flucht', 'Unruhe, Druck, Gereiztheit'], ['Erstarrung', 'leer, müde, abgeschaltet']])
+        cols = [GREEN, ORANGE, BLUE]
+        n = len(lab); gap = 22 * S; bh = (h * S - gap * (n - 1)) // n
+        for i, (a, b) in enumerate(lab):
+            y = i * (bh + gap)
+            d.rounded_rectangle([0, y, w * S, y + bh], 28 * S, fill=cols[i] + (45,))
+            d.rounded_rectangle([0, y, 18 * S, y + bh], 9 * S, fill=cols[i])
+            d.text((44 * S, y + bh // 2 - 54 * S), a, font=f('Bold', 50), fill=DARK)
+            d.text((44 * S, y + bh // 2 + 8 * S), b, font=f('Regular', 38), fill=GREY)
+    elif name == 'balken':
+        items = p['items']  # [[label, wert 0-100], ...]
+        n = len(items); bh = 64 * S; gap = (h * S - n * bh) // max(1, n)
+        for i, (lab, v) in enumerate(items):
+            y = i * (bh + gap) + gap // 2
+            d.text((0, y - 44 * S), lab, font=f('SemiBold', 32), fill=DARK)
+            d.rounded_rectangle([0, y, w * S, y + bh // 1.4], 20 * S, fill=(0, 0, 0, 18))
+            d.rounded_rectangle([0, y, int(w * S * v / 100), y + bh // 1.4], 20 * S, fill=[ACC, GREEN, BLUE, ORANGE][i % 4])
+    return im.resize((w, h), Image.LANCZOS)
+
+
+def grafik(fn, w, h):
+    g = Image.open(GR / fn).convert('RGBA'); g.thumbnail((w - 40, h - 40), Image.LANCZOS)
+    box = Image.new('RGBA', (g.width + 40, g.height + 40), (255, 255, 255, 255)); box.alpha_composite(g, (20, 20))
+    return box
+
+
+# ---------- Folien ----------
+def cover(spec):
+    im = base(); d = ImageDraw.Draw(im)
+    art = spec.get('art', {'type': 'icons', 'icons': ['brain']})
+    gy0, gy1 = 240, 1000
+    t = art['type']
+    if t == 'vs':
+        L, R = art['left'], art['right']
+        for k, (side, col) in enumerate([(L, BLUE), (R, ACC)]):
+            x = 70 + k * 490
+            card(im, (x, gy0 + 40, x + 450, gy1 - 20), 44)
+            paste_icon(im, side['icon'], x + 225 - 140, gy0 + 110, 280)
+            d = ImageDraw.Draw(im)
+            ff = F('Bold', 46)
+            for j, ln in enumerate(side['label'].split('\n')):
+                tw = d.textlength(ln, font=ff)
+                d.text((x + 225 - tw / 2, gy0 + 450 + j * 60), ln, font=ff, fill=col)
+        d.ellipse([W / 2 - 70, gy0 + 290, W / 2 + 70, gy0 + 430], fill=DARK)
+        tw = d.textlength('vs', font=F('ExtraBold', 60))
+        d.text((W / 2 - tw / 2, gy0 + 318), 'vs', font=F('ExtraBold', 60), fill='white')
+    elif t == 'icons':
+        ics = art['icons']
+        if len(ics) == 1:
+            paste_icon(im, ics[0], W // 2 - 300, gy0 + 40, 600)
+        else:
+            sizes = [420, 300, 260][:len(ics)]
+            pos = [(W // 2 - 210, gy0 + 120), (90, gy0 + 20), (W - 350, gy0 + 380)]
+            for nm, s, (x, y) in list(zip(ics, sizes, pos))[::-1]:
+                paste_icon(im, nm, x, y, s)
+    elif t == 'diagramm':
+        card(im, (60, gy0, W - 60, gy1), 44)
+        im.alpha_composite(diagramm(art['name'], W - 200, gy1 - gy0 - 120, art), (100, gy0 + 60))
+    elif t == 'bild':
+        g = grafik(art['file'], W - 160, gy1 - gy0)
+        im.alpha_composite(g, ((W - g.width) // 2, gy0 + (gy1 - gy0 - g.height) // 2))
     d = ImageDraw.Draw(im)
-    size = 150
-    while True:
-        f = F(BEBAS, size); lines = wrap(d, title, f, W - 140)
-        if len(lines) <= 4 or size < 100: break
-        size -= 8
-    lh = int(size * 0.98)
-    y = int(H * 0.80) - lh * len(lines) - 60
-    for l in lines:
-        d.text((72, y), l, font=f, fill='white'); y += lh
-    rich(d, 74, y + 22, sub, 42, W - 150, color=(235, 235, 235), bold='white')
-    d.text((W - 300, H - 230), '@mikebuchberger', font=F(INTER, 30), fill=(220, 220, 220))
+    if art.get('quelle'):
+        d.text((X0, gy1 + 10), art['quelle'], font=F('Regular', 22), fill=LIGHT)
+    size, hh = fit(d, spec['hook'], TW, 420, [92, 86, 80, 74, 68], headline, weight='ExtraBold')
+    y = headline(d, X0, 1060, spec['hook'], size, TW, weight='ExtraBold')
+    if spec.get('sub'):
+        rich(d, X0, y + 24, spec['sub'], 42, TW, color=GREY, bold=DARK)
+    if spec.get('swipe', True):
+        d.text((X0, 1600), 'swipe', font=F('SemiBold', 36), fill=ACC)
+        arrow(d, X0 + 118, 1626, ACC, 44)
     return im
 
 
-def text_slide(title, body, img=None, img_h=560, note=None):
-    def draw(d, y0, im=None):
-        y = y0
-        f = F(BEBAS, 128)
-        for l in wrap(d, title, f, W - 150):
-            d.text((72, y), l, font=f, fill=DARK); y += 126
-        y += 36
-        y = rich(d, 74, y, body, 50, W - 150)
-        if img:
-            g = Image.open(GR + img).convert('RGB'); g.thumbnail((W - 160, img_h))
-            box = Image.new('RGB', (g.width + 24, g.height + 24), 'white'); box.paste(g, (12, 12))
-            y += 40
-            if im is not None: im.paste(box, ((W - box.width) // 2, y))
-            y += box.height
-        return y
-    tmp = Image.new('RGB', (W, H)); hgt = draw(ImageDraw.Draw(tmp), 0)
-    im = Image.new('RGB', (W, H), CREAM); d = ImageDraw.Draw(im)
-    y0 = max(200, (1480 - hgt) // 2 + 60)
-    draw(d, y0, im)
-    if note:
-        d.text((72, H - 300), note, font=F(INTER, 24), fill=(140, 140, 140))
-    d.text((W - 300, H - 250), '@mikebuchberger', font=F(INTER, 30), fill=(150, 150, 150))
-    return im
+def _start(i, n):
+    im = base(); d = ImageDraw.Draw(im); pager(d, i, n); handle(d)
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    return im, lay, ImageDraw.Draw(lay)
 
 
-def cta(photo, line1):
-    im = Image.open(FR + photo).convert('RGB').resize((W, H))
-    im = im.filter(ImageFilter.GaussianBlur(2)); im = ImageEnhance.Brightness(im).enhance(0.55)
+def text_slide(s, i, n):
+    im, lay, d = _start(i, n)
+    y = TOP
+    if s.get('icon'):
+        paste_icon(lay, s['icon'], X0 - 10, y, 210); y += 250
+    d = ImageDraw.Draw(lay)
+    hs, _ = fit(d, s['title'], TW, 320, [76, 70, 64, 58], headline)
+    y = headline(d, X0, y, s['title'], hs, TW) + 34
+    room = BOTTOM - y
+    if s.get('diagramm') or s.get('bild'):
+        room -= 540
+    bs, _ = fit(d, s['body'], TW, room, [54, 52, 50, 48, 46, 44, 42, 40, 38], rich)
+    y = rich(d, X0, y, s['body'], bs, TW)
+    if s.get('diagramm'):
+        lay.alpha_composite(diagramm(s['diagramm'], TW, 460, s), (X0, y + 40)); y += 500
+    if s.get('bild'):
+        g = grafik(s['bild'], TW, 500); lay.alpha_composite(g, ((W - g.width) // 2, y + 30)); y += g.height + 30
+    if s.get('quelle'):
+        ImageDraw.Draw(lay).text((X0, y + 20), s['quelle'], font=F('Regular', 24), fill=LIGHT); y += 50
+    return center(im, lay, y)
+
+
+def liste(s, i, n):
+    im, lay, d = _start(i, n)
+    hs, _ = fit(d, s['title'], TW, 280, [72, 66, 60, 56], headline)
+    y = headline(d, X0, TOP, s['title'], hs, TW) + 34
+    if s.get('intro'):
+        y = rich(d, X0, y, s['intro'], 44, TW) + 20
+    items = s['items']  # [[icon, text], ...]
+    room = (BOTTOM - y) // len(items) - 28
+    ts = min(fit(d, t, TW - 200, room - 60, [46, 44, 42, 40, 38, 36, 34], rich)[0] for _, t in items)
+    for ic, txt in items:
+        th = rich(d, 0, 0, txt, ts, TW - 200, dry=True)
+        ch = max(170, th + 64)
+        card(lay, (X0 - 20, y, W - X0 + 20, y + ch), 32)
+        paste_icon(lay, ic, X0 + 8, y + (ch - 130) // 2, 130, shadow=False)
+        d = ImageDraw.Draw(lay)
+        rich(d, X0 + 170, y + (ch - th) // 2 + 6, txt, ts, TW - 200)
+        y += ch + 28
+    return center(im, lay, y)
+
+
+def vergleich(s, i, n):
+    """Zwei Spalten: links/rechts mit Icon + Überschrift, dann Zeilenpaare."""
+    im, lay, d = _start(i, n)
+    hs, _ = fit(d, s['title'], TW, 260, [70, 64, 58, 54], headline)
+    y = headline(d, X0, TOP, s['title'], hs, TW) + 36
+    cw = (W - 2 * 50 - 30) // 2
+    cols = [(50, BLUE), (50 + cw + 30, ACC)]
+    for (x, col), side in zip(cols, [s['links'], s['rechts']]):
+        paste_icon(lay, side['icon'], x + cw // 2 - 80, y, 160, shadow=False)
+        d = ImageDraw.Draw(lay); ff = F('Bold', 44)
+        tw = d.textlength(side['label'], font=ff)
+        d.text((x + cw / 2 - tw / 2, y + 170), side['label'], font=ff, fill=col)
+    y += 260
+    rows = s['zeilen']  # [[links, rechts], ...]
+    room = (BOTTOM - y) // len(rows) - 22
+    ts = min(fit(d, t, cw - 64, room - 56, [42, 40, 38, 36, 34, 32, 30], rich)[0] for r in rows for t in r)
+    for a, b in rows:
+        ha = rich(d, 0, 0, a, ts, cw - 64, dry=True); hb = rich(d, 0, 0, b, ts, cw - 64, dry=True)
+        ch = max(ha, hb) + 60
+        for (x, col), t in zip(cols, [a, b]):
+            card(lay, (x, y, x + cw, y + ch), 28)
+            d = ImageDraw.Draw(lay)
+            d.rounded_rectangle([x, y, x + 12, y + ch], 6, fill=col)
+            rich(d, x + 38, y + 30, t, ts, cw - 64)
+        y += ch + 22
+    return center(im, lay, y)
+
+
+def cta(spec):
+    photo = spec.get('foto', 'kakao.jpg')
+    im = Image.open(FR / photo).convert('RGB').resize((W, H))
+    im = ImageEnhance.Brightness(im.filter(ImageFilter.GaussianBlur(2))).enhance(0.5).convert('RGBA')
     d = ImageDraw.Draw(im)
-    y = 620
-    for l in wrap(d, line1, F(BEBAS, 112), W - 150):
-        d.text((72, y), l, font=F(BEBAS, 112), fill='white'); y += 110
-    y += 40
-    y = rich(d, 74, y, 'Mein Workbook **„7 Tage raus aus dem Muster“** gibt\'s gratis.', 46, W - 150, color=(235, 235, 235), bold='white')
-    y += 30
-    d.rounded_rectangle([72, y, 72 + 640, y + 96], radius=48, fill=(250, 243, 233))
-    d.text((112, y + 24), '→ Link in meinem Profil', font=F(INTERB, 42), fill=DARK)
-    d.text((74, y + 160), 'Folg mir für mehr über Nervensystem & innere Muster.', font=F(INTER, 34), fill=(225, 225, 225))
+    y = 560
+    y = rich(d, X0, y, spec['frage'], 76, TW, color='white', bold=(255, 200, 170), lh=1.15, wb='ExtraBold', wr='ExtraBold') + 40
+    txt = spec.get('text', 'Wenn du da tiefer reinwillst: Mein Workbook **„7 Tage raus aus dem Muster“** und der **Nervensystem-Check** sind gratis.')
+    y = rich(d, X0, y, txt, 44, TW, color=(235, 235, 235), bold='white') + 40
+    d.rounded_rectangle([X0, y, X0 + 650, y + 104], radius=52, fill=BG)
+    arrow(d, X0 + 44, y + 52, ACC)
+    d.text((X0 + 110, y + 24), 'Link in meinem Profil', font=F('Bold', 44), fill=DARK)
+    rich(d, X0, y + 170, spec.get('folg', 'Folg mir, wenn du mehr über Nervensystem und innere Muster willst.'), 36, TW, color=(225, 225, 225), bold='white')
+    handle(d, light=True)
     return im
+
+
+TYPES = {'text': text_slide, 'liste': liste, 'vergleich': vergleich}
 
 
 def build(spec, outdir):
     os.makedirs(outdir, exist_ok=True)
-    slides = [cover(*spec['cover'])]
-    for s in spec['slides']:
-        slides.append(text_slide(**s))
-    slides.append(cta(*spec['cta']))
-    for i, im in enumerate(slides, 1):
-        im.save(f'{outdir}/{i:02d}.jpg', quality=92)
+    n = len(spec['slides']) + 2
+    slides = [cover(spec['cover'])]
+    for k, s in enumerate(spec['slides'], 2):
+        slides.append(TYPES[s.get('typ', 'text')](s, k, n))
+    slides.append(cta(spec['cta']))
+    for k, im in enumerate(slides, 1):
+        im.convert('RGB').save(f'{outdir}/{k:02d}.jpg', quality=92)
     return len(slides)
 
 

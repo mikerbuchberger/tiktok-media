@@ -1,0 +1,103 @@
+{
+ "N13_Vagusnerv_3_Zustaende": {
+  "title": "Dein Nervensystem hat 3 Gänge",
+  "caption": "ich hab jahrelang gedacht ich bin einfach faul. war aber gang 3 😅 in welchem bist du gerade? #vagusnerv #nervensystem #polyvagal #erschöpfung #selbstregulation",
+  "cover": {
+   "art": {"type": "diagramm", "name": "zustaende"},
+   "hook": "Dein Nervensystem hat **3 Gänge.** Die meisten hängen im falschen fest.",
+   "sub": "Und halten das dann für ihren Charakter."
+  },
+  "slides": [
+   {
+    "icon": "brain",
+    "title": "Okay, kurz der Hintergrund",
+    "body": "Es gibt ein Modell, das mir echt die Augen geöffnet hat: die **Polyvagal-Theorie** von Stephen Porges.\n\nDie Idee dahinter: Dein Nervensystem scannt die ganze Zeit, ob du sicher bist. Ohne dass du es merkst.\n\nUnd je nachdem, was es findet, schaltet es in einen von **drei Gängen.**\n\n(Ist ein Modell, nicht in allen Details bewiesen. Aber im Alltag super hilfreich.)"
+   },
+   {
+    "typ": "liste",
+    "title": "Die 3 Gänge, ganz simpel",
+    "items": [
+     ["relieved_face", "**Gang 1: Sicher.** Du bist neugierig, kannst zuhören, lachen, klar denken. Hier passiert Verbindung."],
+     ["high_voltage", "**Gang 2: Kampf oder Flucht.** Herz schneller, Kiefer fest, alles nervt. Du willst handeln, wegrennen oder diskutieren."],
+     ["face_in_clouds", "**Gang 3: Erstarrung.** Leer, müde, wie hinter Glas. Du scrollst stundenlang und fühlst eigentlich nichts."]
+    ]
+   },
+   {
+    "icon": "turtle",
+    "title": "Gang 3 wird total unterschätzt",
+    "body": "Viele denken bei Stress nur an Hektik. Aber wenn Gang 2 zu lange dauert, zieht der Körper irgendwann die **Notbremse.**\n\nDann fühlst du dich nicht gestresst, sondern einfach **platt und lustlos.** Und hältst dich für faul oder undiszipliniert.\n\nDabei schützt dich dein System gerade. Das war bei mir jahrelang so."
+   },
+   {
+    "typ": "vergleich",
+    "title": "Was du dann eigentlich brauchst",
+    "links": {"icon": "high_voltage", "label": "In Gang 2"},
+    "rechts": {"icon": "face_in_clouds", "label": "In Gang 3"},
+    "zeilen": [
+     ["Energie **rauslassen**: schnell gehen, ausschütteln, Sport", "Sanft **hochfahren**: aufstehen, Fenster auf, kaltes Wasser ins Gesicht"],
+     ["**Lange ausatmen**, z. B. 4 Sek. ein, 6 Sek. aus", "Etwas **Kleines tun**, statt auf Motivation zu warten"],
+     ["Weniger Input: Handy weg, Licht runter", "**Mit jemandem reden**, auch nur kurz"]
+    ]
+   },
+   {
+    "icon": "compass",
+    "title": "Der eigentliche Trick",
+    "body": "Es geht nicht darum, **immer** in Gang 1 zu sein. Das schafft niemand.\n\nEs geht darum, dass du merkst, **wo du gerade bist.** Und dass du wieder zurückfindest.\n\nGenau das heißt für mich ein flexibles Nervensystem. Nicht nie gestresst, sondern **schneller wieder da.**"
+   }
+  ],
+  "cta": {
+   "foto": "kakao.jpg",
+   "frage": "In welchem Gang bist du **gerade?** Schreib's mir in die Kommentare."
+  }
+ },
+ "N14_Aussen_ruhig_innen_Sturm": {
+  "title": "Außen ruhig, innen Sturm",
+  "caption": "falls du immer der ruhige bist und keiner merkt was in dir los ist. schick es jemandem der so ist #innerearbeit #nervensystem #muster #anspannung #gefühle",
+  "cover": {
+   "art": {"type": "vs", "left": {"icon": "relieved_face", "label": "Was die\nanderen sehen"}, "right": {"icon": "cyclone", "label": "Was in dir\nlos ist"}},
+   "hook": "Alle halten dich für **entspannt.** Nur du weißt, was innen los ist.",
+   "sub": "Vielleicht erkennst du dich wieder."
+  },
+  "slides": [
+   {
+    "icon": "speech_balloon",
+    "title": "Du bist der Ruhige",
+    "body": "Wenn andere ausrasten, bleibst du sachlich. Du bist der, den man anruft, wenn's brennt.\n\nUnd ehrlich gesagt bist du auch ein bisschen stolz drauf.\n\nNur: Innen drin rast dein Herz, der Kiefer ist fest und du bist eigentlich **komplett angespannt.** Merkt nur keiner."
+   },
+   {
+    "typ": "liste",
+    "title": "Erkennst du dich hier wieder?",
+    "items": [
+     ["grimacing_face", "Du presst nachts die **Zähne** aufeinander oder wachst mit festem Kiefer auf"],
+     ["face_exhaling", "Du merkst erst abends, dass du den ganzen Tag **kaum geatmet** hast"],
+     ["thought_balloon", "Sobald es still wird, fängt dein **Kopf** an zu rattern"],
+     ["low_battery", "Du bist **fertig**, obwohl du eigentlich nur ruhig geblieben bist"]
+    ]
+   },
+   {
+    "icon": "shield",
+    "title": "Warum du so geworden bist",
+    "body": "Bei vielen war es früher einfach **nicht sicher**, Gefühle zu zeigen. Wut gab Ärger, Traurigkeit wurde weggelächelt, und irgendwer musste ja der Vernünftige sein.\n\nAlso hat dein Nervensystem gelernt: **Runterschlucken schützt.**\n\nDas war damals schlau. Heute kostet es dich halt richtig viel Energie."
+   },
+   {
+    "typ": "vergleich",
+    "title": "Ruhig ist nicht gleich entspannt",
+    "links": {"icon": "locked", "label": "Kontrolliert"},
+    "rechts": {"icon": "leaf_fluttering_in_wind", "label": "Wirklich entspannt"},
+    "zeilen": [
+     ["Du **hältst** dich zusammen", "Du **musst** gar nichts halten"],
+     ["Atem flach, Schultern oben", "Atem geht von allein bis in den Bauch"],
+     ["Danach bist du erschöpft", "Danach hast du noch Energie"]
+    ]
+   },
+   {
+    "icon": "seedling",
+    "title": "Wo du anfangen kannst",
+    "body": "Nicht gleich alles rauslassen wollen. Erstmal nur **bemerken.**\n\nZweimal am Tag kurz checken: Wie fest ist mein Kiefer? Wo halte ich gerade fest?\n\nUnd dann bewusst **loslassen**: Schultern runter, lang ausatmen, vielleicht einmal richtig ausschütteln.\n\nKlingt banal. Aber so lernt dein Körper, dass er nicht mehr dauernd auf der Hut sein muss."
+   }
+  ],
+  "cta": {
+   "foto": "kakao.jpg",
+   "frage": "Bist du auch der **Ruhige**, bei dem keiner merkt, was los ist?"
+  }
+ }
+}

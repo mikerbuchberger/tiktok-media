@@ -1,0 +1,1 @@
+3D-Icons: Microsoft Fluent UI Emoji (MIT-Lizenz), github.com/microsoft/fluentui-emoji
