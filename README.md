@@ -11,3 +11,7 @@ Ablage für Mikes automatische Posts (TikTok + Facebook über Metricool).
 - `tools/build_fb_text.py`: Facebook-Textposts im X-Look als 6-Sek-Loop-Video, Texte in `facebook/fb_texte.json`, Ausgabe `facebook/<id>.mp4`
 - `videos/`: Videos, die von Instagram auf TikTok und Facebook verteilt werden; `videos/verteilt.json` merkt sich, was schon raus ist
 - `tools/build_posts_v1_alt.py`: alter Stil (Foto-Cover), nicht mehr verwenden
+
+## Mikes Ordner (ab 07.12.2026)
+- iCloud Drive → Social Media (früher TikTok_Upload, nicht mehr verwenden). TikTok/FB: `05_TIKTOK_FACEBOOK`, Videos in `05_TIKTOK_FACEBOOK/videos/`.
+- Jeder Clip hat eine ID (P1-M03, QG-<Name>, TRE-<Name>, EIGEN-<Name>); vor dem Posten gegen `videos/verteilt.json` und `Social Media/gepostet.csv` prüfen.

@@ -4,6 +4,7 @@ Ziel: Reichweite, die zu Kunden wird (Erstgespräch, Gruppe, Kurs, Workbook/Chec
 Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei vor jedem Bauen.
 
 ## Aktuelle Regeln (gelten, bis die Auswertung etwas anderes ergibt)
+- HARTE SPERRE (Mike, mehrfach gesagt, nicht verhandelbar): Kein Folienpost auf TikTok/Facebook mit Foto (B-Roll, Landschaft, Mike) auf Folie 1. Vor jedem Planen 01.jpg ansehen. Auch die Auswertung darf diese Regel nicht ändern.
 - Folienposts: Folie 1 Grafik + Hook, nie ein Foto von Mike; Icons/Grafiken auf jeder Folie; lockerer, ausführlicher Freundes-Ton.
 - Facebook: täglich 1 Textpost im X-Look als 6-Sek-Loop (dort lief früher ein Textpost mit ca. 500 neuen Followern).
 - Schwelle: Hat ein Format nach 3–4 Posts im Schnitt unter 300 Aufrufe (TikTok) → Format ändern, nicht nur das Thema.
