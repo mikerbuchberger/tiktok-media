@@ -3,10 +3,11 @@
  "posts": [
   {
    "id": "FB01",
-   "status": "bereit",
-   "datum": "",
+   "status": "geplant",
+   "datum": "2026-12-07 18:00 (Meta direkt)",
    "caption": "Kennst du das? Schreib mir, wie du das siehst.",
-   "text": "Ich hab jahrelang gedacht, ich bin einfach faul.\n\nMorgens keine Energie. Nachmittags nur noch auf dem Sofa. Und dann das schlechte Gewissen, weil ich wieder nichts geschafft hab.\n\n**Heute weiß ich: Ich war nicht faul. Mein Nervensystem war im Sparmodus.**\n\nWenn du zu lange unter Strom stehst, zieht dein Körper irgendwann die Notbremse. Dann fühlst du dich nicht gestresst, sondern leer.\n\nUnd der größte Fehler, den ich damals gemacht hab: Mich noch mehr anzutreiben.\n\n**Manchmal ist nicht Disziplin die Lösung, sondern Sicherheit.**"
+   "text": "Ich hab jahrelang gedacht, ich bin einfach faul.\n\nMorgens keine Energie. Nachmittags nur noch auf dem Sofa. Und dann das schlechte Gewissen, weil ich wieder nichts geschafft hab.\n\n**Heute weiß ich: Ich war nicht faul. Mein Nervensystem war im Sparmodus.**\n\nWenn du zu lange unter Strom stehst, zieht dein Körper irgendwann die Notbremse. Dann fühlst du dich nicht gestresst, sondern leer.\n\nUnd der größte Fehler, den ich damals gemacht hab: Mich noch mehr anzutreiben.\n\n**Manchmal ist nicht Disziplin die Lösung, sondern Sicherheit.**",
+   "song": "Everything (Instrumental) – Flower Waves"
   },
   {
    "id": "FB02",

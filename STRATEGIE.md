@@ -10,7 +10,9 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 
 ## Läuft gerade (Tests)
 - 07.12.2026: Folien v2 (Grafik-Cover, Listen, Gegenüberstellungen) gestartet.
-- 07.12.2026: Facebook-X-Textposts gestartet, direkt über Meta Business Suite statt Metricool.
+- 07.12.2026: Facebook-X-Textposts gestartet, direkt über Meta Business Suite statt Metricool (FB01 heute 18:00, mit ruhiger Musik aus der Meta-Bibliothek).
+- 07.12.2026: Facebook läuft komplett über Meta direkt (Folienposts als Foto-Beitrag), Metricool nur noch TikTok. Spart Metricool-Kontingent.
+- Datenpunkt vor dem Umbau: Folienpost „Entspannt oder nur abgeschaltet?“ (alter Stil) hatte auf Facebook 5.201 Aufrufe, Facebook-Folien funktionieren also grundsätzlich.
 
 ## Learnings (neueste oben, mit Zahlen)
 - (noch leer, die erste Auswertung trägt hier ein)
