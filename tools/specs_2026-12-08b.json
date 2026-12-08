@@ -1,0 +1,60 @@
+{
+ "N19_Faul_oder_Sparmodus": {
+  "title": "Faul oder im Sparmodus?",
+  "caption": "ich hab mich jahrelang faul genannt. war ich nicht 🫠 erkennst du dich wieder? #nervensystem #erschöpfung #faul #selbstregulation #mentalegesundheit",
+  "cover": {
+   "art": {"type": "vs", "left": {"icon": "couch_and_lamp", "label": "„Ich bin\nfaul“"}, "right": {"icon": "low_battery", "label": "Sparmodus"}},
+   "hook": "POV: Du nennst dich **faul.** Dabei ist dein Nervensystem einfach **leer.**",
+   "sub": "Der Unterschied in 30 Sekunden."
+  },
+  "slides": [
+   {
+    "typ": "vergleich",
+    "title": "Woran du den Unterschied merkst",
+    "links": {"icon": "couch_and_lamp", "label": "Keine Lust"},
+    "rechts": {"icon": "low_battery", "label": "Sparmodus"},
+    "zeilen": [
+     ["Du **willst** einfach gerade nicht", "Du **willst**, aber kommst nicht in die Gänge"],
+     ["Nach einer Pause hast du wieder Bock", "Nach der Pause bist du **genauso leer**"],
+     ["Kein schlechtes Gewissen", "Dauernd **schlechtes Gewissen**"],
+     ["Hilft: ein Tritt in den Hintern", "Hilft: **Sicherheit statt Druck**"]
+    ]
+   }
+  ],
+  "cta": {
+   "foto": "kakao.jpg",
+   "frage": "Wie oft hast du dich schon **faul** genannt?"
+  }
+ },
+ "N20_Dezember_Plan": {
+  "title": "Mach das im Dezember, damit du nicht leer ins neue Jahr gehst",
+  "caption": "dezember ist für viele der stressigste monat. speicher dir das und fang heute mit nummer 1 an #dezember #stress #nervensystem #weihnachtsstress #selbstfürsorge",
+  "cover": {
+   "art": {"type": "icons", "icons": ["spiral_calendar", "snowflake", "hot_beverage"]},
+   "hook": "Mach das im **Dezember**, damit du nicht **leer** ins neue Jahr gehst.",
+   "sub": "5 Mini-Schritte, je unter 5 Minuten."
+  },
+  "slides": [
+   {
+    "typ": "liste",
+    "title": "Dein Dezember-Plan fürs Nervensystem",
+    "items": [
+     ["face_exhaling", "**Morgens 5 lange Ausatmer**, bevor du aufs Handy schaust"],
+     ["person_walking", "**Jeden Tag 10 Minuten raus**, auch wenn es grau ist"],
+     ["shield", "**Ein Nein pro Woche** zu einem Termin, der dich nur stresst"],
+     ["hot_beverage", "**Eine Pause ohne Bildschirm**: Tee, Fenster, nichts tun"],
+     ["bed", "**Abends runterfahren**: ab einer Stunde vor dem Schlafen keine Mails mehr"]
+    ]
+   },
+   {
+    "icon": "seedling",
+    "title": "Warum gerade jetzt",
+    "body": "Ich kenn das von mir selbst: Im Dezember will man noch alles erledigen, alle sehen, alles schön machen. Und am 1. Januar ist man dann **komplett durch.**\n\nDein Nervensystem braucht keine großen Vorsätze. Es braucht **kleine, sichere Momente**, jeden Tag.\n\nSuch dir eins aus. Nur eins. Und mach das bis Weihnachten."
+   }
+  ],
+  "cta": {
+   "foto": "balkon.jpg",
+   "frage": "Welches davon nimmst du **mit?**"
+  }
+ }
+}
