@@ -1,0 +1,313 @@
+{
+ "N21_Abschalten_oder_Betaeuben": {
+  "title": "Abschalten oder betäuben?",
+  "caption": "ich dachte netflix und wein am abend ist meine erholung. war eher ein lautstärkeregler 🙃 wie schaltest du ab? #abschalten #nervensystem #erholung #innerearbeit #stressabbau",
+  "cover": {
+   "art": {
+    "type": "vs",
+    "left": {
+     "icon": "herb",
+     "label": "Abschalten"
+    },
+    "right": {
+     "icon": "television",
+     "label": "Betäuben"
+    }
+   },
+   "hook": "Du denkst, du **schaltest ab.** In Wahrheit drehst du nur den Ton leiser.",
+   "sub": "Der Unterschied, der mir viel erklärt hat."
+  },
+  "slides": [
+   {
+    "icon": "wine_glass",
+    "title": "Mein Feierabend früher",
+    "body": "Heimkommen, Couch, Serie an, Handy in der Hand. Manchmal noch ein Glas Wein dazu. Für mich war das **Entspannung.**\n\nNur komisch: Am nächsten Morgen war ich genauso fertig wie am Abend davor.\n\nIrgendwann hab ich kapiert, dass ich mich nicht erholt hab. Ich hab den Stress nur **übertönt.**"
+   },
+   {
+    "typ": "vergleich",
+    "title": "Der Unterschied auf einen Blick",
+    "links": {
+     "icon": "herb",
+     "label": "Abschalten"
+    },
+    "rechts": {
+     "icon": "television",
+     "label": "Betäuben"
+    },
+    "zeilen": [
+     [
+      "Du **spürst** deinen Körper wieder",
+      "Du spürst **möglichst wenig**"
+     ],
+     [
+      "Danach bist du **wacher** und klarer",
+      "Danach bist du eher **matschig**"
+     ],
+     [
+      "Du kannst damit **aufhören**",
+      "Noch eine Folge, noch ein Scroll"
+     ],
+     [
+      "Ruhe darf **da sein**",
+      "Ruhe wird **sofort gefüllt**"
+     ]
+    ]
+   },
+   {
+    "icon": "brain",
+    "title": "Warum Betäuben so verlockend ist",
+    "body": "Wenn dein Nervensystem den ganzen Tag unter Strom stand, ist da abends oft noch **ganz viel Anspannung.** Und die fühlt sich unangenehm an, sobald es still wird.\n\nAlso sucht dein Kopf den schnellsten Weg, das nicht spüren zu müssen. Bildschirm, Essen, Alkohol, Scrollen.\n\nDas ist kein Charakterfehler. Das ist ein **Schutz.** Nur einer, der dich nicht auflädt."
+   },
+   {
+    "typ": "liste",
+    "title": "Was bei mir wirklich abschaltet",
+    "items": [
+     [
+      "person_walking",
+      "**10 Minuten gehen** nach der Arbeit, ohne Kopfhörer"
+     ],
+     [
+      "bathtub",
+      "**Warm duschen** und dabei bewusst die Schultern sinken lassen"
+     ],
+     [
+      "face_exhaling",
+      "**Ein paar lange Ausatmer**, bevor ich überhaupt die Couch sehe"
+     ],
+     [
+      "people_hugging",
+      "**Mit jemandem reden**, bei dem ich nichts darstellen muss"
+     ]
+    ]
+   },
+   {
+    "icon": "seedling",
+    "title": "Du musst nicht alles streichen",
+    "body": "Ich schau immer noch Serien. Ehrlich. Es geht nicht darum, perfekt zu sein.\n\nAber ich mach vorher **zehn Minuten echtes Runterfahren.** Erst den Körper entladen, dann die Couch.\n\nDer Unterschied ist riesig. Die Serie ist dann **Genuss** und kein Fluchtweg mehr."
+   }
+  ],
+  "cta": {
+   "foto": "kakao.jpg",
+   "frage": "Wie schaltest du **wirklich** ab?"
+  }
+ },
+ "N22_Anzeichen_Gefuehle_wegdruecken": {
+  "title": "5 Anzeichen, dass du gelernt hast, Gefühle wegzudrücken",
+  "caption": "bei nummer 2 hab ich mich echt ertappt gefühlt. welche kennst du von dir? #gefühle #innerearbeit #nervensystem #muster #emotionen",
+  "cover": {
+   "art": {
+    "type": "icons",
+    "icons": [
+     "locked",
+     "broken_heart",
+     "face_in_clouds"
+    ]
+   },
+   "hook": "5 Anzeichen, dass du früh gelernt hast, **Gefühle wegzudrücken.**",
+   "sub": "Ich hab mich in fast allen wiedererkannt."
+  },
+  "slides": [
+   {
+    "icon": "child",
+    "title": "Wie das oft anfängt",
+    "body": "Viele von uns haben als Kind gelernt: Wut ist nicht okay. Traurig sein nervt die anderen. Angst zeigt man nicht.\n\nAlso drückt man es weg. Nicht bewusst, sondern ganz automatisch. Und das hat damals auch **Sinn gemacht.** Es hat dich geschützt.\n\nNur läuft dieses Programm oft heute noch, obwohl du es **längst nicht mehr brauchst.**"
+   },
+   {
+    "typ": "liste",
+    "title": "Die ersten drei Anzeichen",
+    "items": [
+     [
+      "speech_balloon",
+      "**Du sagst sofort „passt schon“**, auch wenn gar nichts passt"
+     ],
+     [
+      "man_facepalming",
+      "**Du lachst, wenn es eigentlich wehtut.** Humor als Schutzschild"
+     ],
+     [
+      "magnifying_glass_tilted_left",
+      "**Du weißt oft nicht, was du fühlst.** Nur dass irgendwas nicht stimmt"
+     ]
+    ]
+   },
+   {
+    "typ": "liste",
+    "title": "Und diese zwei kennen viele",
+    "items": [
+     [
+      "volcano",
+      "**Es staut sich und knallt dann.** Lange nichts, dann plötzlich eine Reaktion, die viel zu groß ist für den Anlass"
+     ],
+     [
+      "anatomical_heart",
+      "**Dein Körper meldet sich statt dir.** Enger Hals, Druck auf der Brust, ein Bauch, der ständig rumort"
+     ]
+    ]
+   },
+   {
+    "icon": "mending_heart",
+    "title": "Was ich dabei gelernt hab",
+    "body": "Gefühle verschwinden nicht, wenn du sie wegdrückst. Sie gehen nur **in den Körper.** Dort sitzen sie dann als Anspannung, die du irgendwann für normal hältst.\n\nDas ist keine Diagnose, und es kann auch andere Gründe haben. Wenn dich etwas stark belastet, hol dir bitte Unterstützung.\n\nAber bei mir war es genau so. Und es hat sich **langsam gelöst**, als ich angefangen hab hinzuspüren."
+   },
+   {
+    "icon": "feather",
+    "title": "Ein kleiner Anfang",
+    "body": "Frag dich ein paar Mal am Tag: **Wo im Körper spür ich gerade was?** Nicht warum. Nur wo.\n\nVielleicht ist es der Hals, vielleicht der Bauch. Leg kurz eine Hand drauf und atme dahin.\n\nDu musst nichts lösen. Du übst nur, wieder **Kontakt** aufzunehmen. Das ist der erste Schritt raus aus dem Wegdrücken."
+   }
+  ],
+  "cta": {
+   "foto": "selfie.jpg",
+   "frage": "Welches Anzeichen hat dich **erwischt?**"
+  }
+ },
+ "N23_Stress_kommt_nicht_runter": {
+  "title": "Stress ist nicht das Problem. Dass er nicht mehr runterkommt, schon.",
+  "caption": "hat mir echt die augen geöffnet. stress an sich ist gar nicht schlimm 🤯 kommt deiner abends noch runter? #stress #nervensystem #dauerstress #cortisol #körperwissen",
+  "cover": {
+   "art": {
+    "type": "diagramm",
+    "name": "stresskurve",
+    "labels": [
+     "gesunder Stress",
+     "Dauerstress",
+     "Zeit"
+    ],
+    "quelle": "Grafik vereinfacht, nach McEwen, NEJM 1998 (Allostatic Load)"
+   },
+   "hook": "Stress ist nicht das Problem. Sondern dass er **nicht mehr runterkommt.**",
+   "sub": "Ein Körper-Fakt, der mir viel erklärt hat."
+  },
+  "slides": [
+   {
+    "icon": "high_voltage",
+    "title": "Stress ist eigentlich was Gutes",
+    "body": "Klingt komisch, ist aber so. Dein Körper ist **gebaut für Stress.** Herz schneller, mehr Energie, voller Fokus. Damit hat er dich durch Prüfungen, Deadlines und schwierige Gespräche gebracht.\n\nDas Entscheidende kommt danach: Normalerweise fährt dein System wieder **runter.** Puls ruhiger, Muskeln weicher, Verdauung wieder an."
+   },
+   {
+    "icon": "chart_increasing",
+    "title": "Was bei Dauerstress passiert",
+    "body": "Folgt eine Belastung auf die nächste, kommt dein Körper nicht mehr zurück in die Ruhe. Er bleibt **oben hängen.**\n\nDer Forscher Bruce McEwen nannte das **Allostatic Load**: die Last, die sich so ansammelt.",
+    "diagramm": "stresskurve",
+    "labels": [
+     "gesunder Stress",
+     "Dauerstress",
+     "Zeit"
+    ],
+    "quelle": "Quelle: McEwen BS, NEJM 1998; Grafik vereinfacht"
+   },
+   {
+    "typ": "liste",
+    "title": "So fühlt sich das an",
+    "items": [
+     [
+      "zzz",
+      "Du bist **müde, aber nicht schläfrig.** Abends im Bett ist der Kopf hellwach"
+     ],
+     [
+      "grimacing_face",
+      "**Schultern und Kiefer** sind dauernd leicht angespannt"
+     ],
+     [
+      "sun_behind_cloud",
+      "Selbst am **Wochenende** wirst du nicht richtig ruhig"
+     ],
+     [
+      "stethoscope",
+      "Du wirst **schneller krank** oder brauchst länger, um wieder fit zu sein"
+     ]
+    ]
+   },
+   {
+    "typ": "vergleich",
+    "title": "Was ich lange falsch gemacht hab",
+    "links": {
+     "icon": "stopwatch",
+     "label": "Früher"
+    },
+    "rechts": {
+     "icon": "herb",
+     "label": "Heute"
+    },
+    "zeilen": [
+     [
+      "Weniger Stress im Leben **versuchen**",
+      "Nach dem Stress **bewusst runterfahren**"
+     ],
+     [
+      "Erholung im **Urlaub** nachholen",
+      "Kleine Pausen **jeden Tag**"
+     ],
+     [
+      "Den Kopf beruhigen wollen",
+      "Erst den **Körper** beruhigen"
+     ]
+    ]
+   },
+   {
+    "icon": "person_walking",
+    "title": "Den Stress zu Ende bringen",
+    "body": "Was mir geholfen hat: Stress nicht nur aushalten, sondern ihn **abschließen.** Dein Körper will die Energie, die er bereitgestellt hat, auch wieder loswerden.\n\nNach einem harten Tag zügig gehen, ein paar Minuten schütteln, lang ausatmen. Klingt banal.\n\nAber so bekommt dein System das Signal: **Vorbei. Du darfst wieder runter.**"
+   }
+  ],
+  "cta": {
+   "foto": "schreibtisch.jpg",
+   "frage": "Kommt dein Stress abends noch **runter?**"
+  }
+ },
+ "N24_POV_Mir_gehts_gut": {
+  "title": "POV: Du sagst „mir geht's gut“",
+  "caption": "„mir geht's gut“ hab ich jahrelang gesagt. mein kiefer hat was anderes erzählt 😅 kennst du das? #nervensystem #anspannung #innerearbeit #körpersprache #mentalegesundheit",
+  "test": "T1 Kurz-POV (3 Folien), zweiter Post nach N19",
+  "cover": {
+   "art": {
+    "type": "vs",
+    "left": {
+     "icon": "thumbs_up",
+     "label": "„Mir geht's\ngut“"
+    },
+    "right": {
+     "icon": "anatomical_heart",
+     "label": "Dein Körper"
+    }
+   },
+   "hook": "POV: Du sagst **„mir geht's gut“.** Dein Körper sieht das **anders.**",
+   "sub": "Was er dir eigentlich sagen will."
+  },
+  "slides": [
+   {
+    "typ": "vergleich",
+    "title": "Was du sagst und was dein Körper sagt",
+    "links": {
+     "icon": "thumbs_up",
+     "label": "Du sagst"
+    },
+    "rechts": {
+     "icon": "anatomical_heart",
+     "label": "Dein Körper"
+    },
+    "zeilen": [
+     [
+      "„Alles gut, bin nur **müde**“",
+      "Seit Wochen **kein tiefer Schlaf**"
+     ],
+     [
+      "„Ich bin **total entspannt**“",
+      "Kiefer **zusammengebissen**, Schultern oben"
+     ],
+     [
+      "„Stress? Hab ich **nicht**“",
+      "Flacher Atem, **Bauch fest**"
+     ],
+     [
+      "„Ich brauch **keine Pause**“",
+      "Kopfschmerzen jeden **Freitag**"
+     ]
+    ]
+   }
+  ],
+  "cta": {
+   "foto": "bett.jpg",
+   "frage": "Wie oft sagst du **„passt schon“?**"
+  }
+ }
+}

@@ -292,6 +292,55 @@
    "tiktok": "FEHLER 2026-12-09 12:30: Metricool account limit, nicht veröffentlicht",
    "facebook": "geplant 2026-12-09 12:30 (Meta)",
    "test": "T2 Datums-Plan-Hook (4 Folien), Format laut Slideshow-Trenddaten ca. 4x Normalwert"
+  },
+  {
+   "id": "N21",
+   "titel": "Abschalten oder betäuben?",
+   "ordner": "2026-12-09_N21_Abschalten_oder_Betaeuben",
+   "folien": 7,
+   "caption_tiktok": "ich dachte netflix und wein am abend ist meine erholung. war eher ein lautstärkeregler 🙃 wie schaltest du ab? #abschalten #nervensystem #erholung #innerearbeit #stressabbau",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": "",
+   "tiktok": "",
+   "facebook": ""
+  },
+  {
+   "id": "N22",
+   "titel": "5 Anzeichen, dass du gelernt hast, Gefühle wegzudrücken",
+   "ordner": "2026-12-09_N22_Anzeichen_Gefuehle_wegdruecken",
+   "folien": 7,
+   "caption_tiktok": "bei nummer 2 hab ich mich echt ertappt gefühlt. welche kennst du von dir? #gefühle #innerearbeit #nervensystem #muster #emotionen",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": "",
+   "tiktok": "",
+   "facebook": ""
+  },
+  {
+   "id": "N23",
+   "titel": "Stress ist nicht das Problem. Dass er nicht mehr runterkommt, schon.",
+   "ordner": "2026-12-09_N23_Stress_kommt_nicht_runter",
+   "folien": 7,
+   "caption_tiktok": "hat mir echt die augen geöffnet. stress an sich ist gar nicht schlimm 🤯 kommt deiner abends noch runter? #stress #nervensystem #dauerstress #cortisol #körperwissen",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": "",
+   "tiktok": "",
+   "facebook": ""
+  },
+  {
+   "id": "N24",
+   "titel": "POV: Du sagst „mir geht's gut“",
+   "ordner": "2026-12-09_N24_POV_Mir_gehts_gut",
+   "folien": 3,
+   "caption_tiktok": "„mir geht's gut“ hab ich jahrelang gesagt. mein kiefer hat was anderes erzählt 😅 kennst du das? #nervensystem #anspannung #innerearbeit #körpersprache #mentalegesundheit",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": "",
+   "tiktok": "",
+   "facebook": "",
+   "test": "T1 Kurz-POV (3 Folien), zweiter Post nach N19"
   }
  ]
 }
