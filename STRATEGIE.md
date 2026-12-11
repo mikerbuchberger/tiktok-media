@@ -4,23 +4,35 @@ Ziel: Reichweite, die zu Kunden wird (Erstgespräch, Gruppe, Kurs, Workbook/Chec
 Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei vor jedem Bauen.
 
 ## Aktuelle Regeln (gelten, bis die Auswertung etwas anderes ergibt)
+- ⚠️ 11.12.: BLOCKER Metricool-Kontolimit. Seit 09.12. 12:30 sind ALLE TikTok-Posts mit „You have reached your Metricool account limit“ gescheitert (N20, N15, N16, N17, N18). Letzter echter TikTok-Post: N19 am 09.12. 07:30. Mike muss den Metricool-Tarif hochstufen (oder das Limit läuft ab). Bis dahin nichts Neues in Metricool einplanen, sondern vorher prüfen: getScheduledPosts → Status ERROR?
+- Nach jedem Einplanen am Folgetag kontrollieren, ob der Post wirklich PUBLISHED ist. „geplant“ in queue.json heißt nicht „online“.
+- Ab 11.12.: Facebook-X-Textposts (6-Sek-Loop) PAUSIERT (Median 6,5 Aufrufe aus 4 Posts). Facebook-Folien (Album) ebenfalls nicht mehr aktiv bauen (Median 36 Impressionen aus 16 Posts). Facebook bekommt stattdessen Mikes Videos als Reels (Median 212, Ausreißer 4.814 und 1.006).
 - Ab 08.12.: TikTok-Posts mind. 4 Std. auseinander, nur 07:30 / 12:30 (/ 18:00). Posts dazwischen wurden nicht ausgespielt.
-- Ab 08.12.: Videos (Median 261) nur noch mit großem Text-Hook in der ersten Sekunde und einer Caption, die eine Frage stellt; das „Fühlen“-Video (472, beste Likes-Quote) ist die Vorlage: kurz, persönlich, Gefühl statt Erklärung.
+- Ab 08.12.: Videos nur mit großem Text-Hook in der ersten Sekunde und einer Caption mit Frage; Vorlage „Oder einfach fühlen …“ (484).
 - HARTE SPERRE (Mike, mehrfach gesagt, nicht verhandelbar): Kein Folienpost auf TikTok/Facebook mit Foto (B-Roll, Landschaft, Mike) auf Folie 1. Vor jedem Planen 01.jpg ansehen. Auch die Auswertung darf diese Regel nicht ändern.
-- Folienposts: Folie 1 Grafik + Hook, nie ein Foto von Mike; Icons/Grafiken auf jeder Folie; lockerer, ausführlicher Freundes-Ton.
-- Facebook: täglich 1 Textpost im X-Look als 6-Sek-Loop (dort lief früher ein Textpost mit ca. 500 neuen Followern).
+- Folienposts: Folie 1 Grafik + Hook, nie ein Foto von Mike; Icons/Grafiken auf jeder Folie; lockerer, ausführlicher Freundes-Ton; keine Domain; letzte Folie CTA mit Foto.
 - Schwelle: Hat ein Format nach 3–4 Posts im Schnitt unter 300 Aufrufe (TikTok) → Format ändern, nicht nur das Thema.
 
 ## Läuft gerade (Tests)
-- 08.12.2026 T1 Kurz-POV: 3 Folien (Cover-POV-Hook, 1 Gegenüberstellung, CTA) statt 7. Kopie Outlier @mindfulnesswithdesiree „POV: du nennst dich faul, dabei ist dein Nervensystem überfordert“ (1,3 Mio.). Erster Post N19. Bewerten nach 3 Posts gegen v2 (7 Folien).
-- 08.12.2026 T2 Datums-Plan-Hook: „Mach das im Dezember, damit …“ + 1 Listenfolie mit 5 Mini-Schritten (Speicher-Post). Erster Post N20. Bis Silvester passend, danach „im Januar“.
-- Planung: N19/N20 vor N15–N18 einplanen (bevorzugt 07:30), N15–N18 bleiben bereit (v2 noch ohne Zahlen).
-- 07.12.2026: Folien v2 (Grafik-Cover, Listen, Gegenüberstellungen) gestartet.
-- 07.12.2026: Facebook-X-Textposts gestartet, direkt über Meta Business Suite statt Metricool (FB01 heute 18:00, mit ruhiger Musik aus der Meta-Bibliothek).
-- 07.12.2026: Facebook läuft komplett über Meta direkt (Folienposts als Foto-Beitrag), Metricool nur noch TikTok. Spart Metricool-Kontingent.
-- Datenpunkt vor dem Umbau: Folienpost „Entspannt oder nur abgeschaltet?“ (alter Stil) hatte auf Facebook 5.201 Aufrufe, Facebook-Folien funktionieren also grundsätzlich.
+- 11.12.2026 T3 Körper-Cover: Label-Pille „DEIN KÖRPER“, riesiger Titel in Versalien („DER ANGSTMUSKEL“, „DER STRESSKIEFER“), Körpergrafik mit leuchtender Zone, 5 Folien. Kopie Outlier @danielotmar_official „DER STRESS MUSKEL – Dein Patient atmet nur in die Brust“ (Folienpost, 16,4 Tsd. = 13,7× sein Median 1,2 Tsd.). Posts N25, N26 (bereit), als Nächstes vor N21–N24 einplanen, sobald Metricool wieder geht. Serie möglich: Nacken, Zwerchfell. Cover-Typ `koerper` in build_posts.py (zone: psoas, kiefer, zwerchfell, nacken). Bewerten nach 3 Posts gegen v2 (Median 381).
+- 11.12.2026 T4 Facebook nur Reels: Mikes Videos (Talking Head, Qigong) als Facebook-Reel, gern mit Kommentar-Stichwort (MUSTER/QIGONG). Ausreißer „Du hast die Kontrolle über deinen inneren Zustand“ (05.12., 4.814 Aufrufe, 14 Likes) als Vorlage: ruhiges Statement, Status/Gelassenheit, kein Erklärvideo. Dieses Video auch auf TikTok bringen, sobald Metricool wieder geht.
+- 08.12.2026 T1 Kurz-POV (3 Folien): N19 383 Aufrufe (bester v2-Post, gleichauf mit N13). N24 bereit. Noch 1–2 Posts bis zur Bewertung.
+- 08.12.2026 T2 Datums-Plan-Hook: N20 nie auf TikTok erschienen (Metricool-Limit), auf Facebook 16 Impressionen. Bleibt bereit, bis Silvester nutzbar.
+- 07.12.2026: Folien v2 (Grafik-Cover, Listen, Gegenüberstellungen) laufen. Facebook über Meta direkt.
 
 ## Learnings (neueste oben, mit Zahlen)
+### Auswertung 11.12.2026 (Zeitraum 27.11.–11.12., Metricool)
+- WICHTIGSTES: TikTok seit 09.12. 07:30 ohne neuen Post. 5 eingeplante Folienposts sind am Metricool-Kontolimit gescheitert. Der Autopilot hat sie in queue.json als „geplant“ geführt, ohne zu prüfen.
+- TikTok Folien v2 (3 Posts): N19 „Faul oder im Sparmodus?“ (T1, 3 Folien) 383, N13 „3 Gänge“ 381, N14 „Außen ruhig, innen Sturm“ 234. Median 381, Schnitt 333 → knapp über 300, bleibt, aber Cover wird getestet (T3).
+- TikTok Folien alt (11 Posts im Slot): Median 348 (219–461). Bester: „Stress oder Burnout?“ 461, „Zustand Nervensystem“ 448. Schlechteste: Atem-Themen 219 und 266 → Atem weiter meiden.
+- TikTok Videos (3): Median 258 (253–484). Unter 300. Seit 01.12. kein neues TikTok-Video.
+- Nicht ausgespielte Folienposts: 2, 5, 9 Aufrufe (außerhalb Slot/zu kurz hintereinander).
+- Shares/Kommentare auf TikTok nahezu 0 bei allen Formaten. Saves meldet Metricool für den Account nicht.
+- Facebook Reels (Mikes Videos, 24 Stück): Median 212. Ausreißer: „Du hast die Kontrolle über deinen inneren Zustand“ 4.814 (23×, 14 Likes), Qigong im Nebel 1.006 (5×), „Gefühle fühlen“-Varianten 550 und 455.
+- Facebook X-Text-Loops (FB01–FB04): 7, 10, 6, 5 Aufrufe → tot, pausiert.
+- Facebook Folien-Alben (16): Median 36 Impressionen (1–53). Auch über Meta direkt kein Unterschied zu Metricool → tot.
+- Follower: TikTok 4.730 → 4.739 (+9), Facebook 540 → 542 (+2). Posts bringen fast keine Follower.
+
 ### Auswertung 08.12.2026 (Zeitraum 24.11.–08.12., Metricool; TikTok-Zahlen erst bis 04.12. synchronisiert)
 - TikTok Folien alt (7 normale Posts): Median 362 Aufrufe (252–453). Bester: „Stress oder Burnout?“ 453, dann „Was dich an anderen nervt“ 392 (14 Likes). Schlechtester normaler: „5 Min Atmen schlagen Meditation“ 252. Über der 300er-Schwelle, aber knapp und flach: kein Post über 2× Median, Shares fast 0.
 - 3 Folienposts mit 2–5 Aufrufen (28.11., 29.11., N04 02.12. 10:06): praktisch nicht ausgespielt. Gemeinsam: außerhalb der 07:30/12:30-Slots bzw. kurz hintereinander gepostet. Regel: mind. 4 Std. Abstand zwischen TikTok-Posts.
@@ -31,6 +43,15 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 - Mac/eingebauter Browser war offline: Meta-Insights und TikTok-Profil nicht direkt gelesen.
 
 ## Ideen-Backlog aus Konkurrenz/Outlier-Recherche
+Recherche 11.12. (eingebauter Browser, TikTok-Profile, nur gelesen; Faktor = Aufrufe / Median der letzten ~18 Posts des Accounts):
+- @danielotmar_official (Median 1,2 Tsd.): Folienpost „DER STRESS MUSKEL – Dein Patient atmet nur in die Brust. Schau genauer hin.“ 16,4 Tsd. (13,7×). Großer Versalien-Titel + Anatomie-Grafik → umgesetzt als T3. Außerdem Video „Kommentiere mit ‚Trauma‘, wenn du erkennen willst, wo körperlicher Druck ein Symbol für unterdrückte Gefühle ist“ 940 Tsd. (785×): Kommentar-Stichwort + Körperkarte. → Idee: Mike-Video „Wo dein Körper Stress festhält“ mit Kommentar MUSTER.
+- @emiliaplock (Median 4,7 Tsd.): Selfie-Video, 1 Satz Text „Hört auf cool zu sein & fangt an echt zu sein“, Caption „Wichtig“, 58 Tsd. (12×, 542 Saves). Ihr größter: „Weil du es immer geschafft hast“ 1,3 Mio. → Idee: Mike filmt 5 Sek. Gesicht/Blick, 1 Satz Text („Du bist nicht faul. Du bist erschöpft.“). Braucht Clip von Mike.
+- @sofja_kosheleva (Median 3,8 Tsd.): Talking Head „Das größte Anzeichen, dass du ihn nicht interessierst“ 30,2 Tsd. (8×, 392 Saves). „Nummer 1 Anzeichen“-Hook → als Folien-Hook testen: „Das größte Anzeichen, dass dein Nervensystem im Überlebensmodus ist“.
+- @psychologe_lukas (Median 1,1 Tsd.): „Nähe darf ein festes Ritual sein“ 34,3 Tsd. (30×), Alltagsszene Paar. Alte Hits: „Erkennst du dich in einem der Punkte? (Bindungsangst)“ 773 Tsd. → Beziehungsthemen ziehen stärker als Körperthemen.
+- @doga_222 (Median 9 Tsd.): „Gedankenangst entsteht im Kopf … körperliche Angst ist real und schützt uns“ 636 Tsd. (70×) → Gegenüberstellung Kopf-Angst vs. Körper-Angst als v2-Vergleichsfolie.
+- @jelenakonni (Median 7 Tsd.): Foto-Post „time to introduce myself“ 87,9 Tsd. (12,6×) → Idee: Vorstellungs-Post „Wer ich bin und warum ich über Nervensystem rede“ (Ausnahme der Foto-Sperre gilt NICHT für Folie 1: Folie 1 als Grafik/Text).
+
+Ältere Recherche (08.12.):
 Recherche 08.12. (Mac offline, daher über Websuche/Trenddaten, nicht direkt auf TikTok):
 - @mindfulnesswithdesiree: „POV: du nennst dich faul, obwohl dein Nervensystem überfordert ist“, Talking Head 1:36, 1,3 Mio. Aufrufe → umgesetzt als N19 (Folien). Auch als Video mit Mike testen.
 - @iam_thearchitect: „Rest is part of work“, Voiceover über B-Roll, 2:19, 6,2 Mio. → Idee: Mike spricht über Ruhe als Leistung, B-Roll Wald/Balkon.

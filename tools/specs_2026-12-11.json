@@ -1,0 +1,64 @@
+{
+ "N25_Der_Angstmuskel": {
+  "title": "Der Angstmuskel",
+  "caption": "ich wusste jahrelang nicht, dass dieser muskel existiert. dabei hat er mich die ganze zeit festgehalten 😅 spürst du deine hüfte gerade? #psoas #nervensystem #tre #stressabbau #körpergedächtnis",
+  "cover": {
+   "art": {"type": "koerper", "zone": "psoas", "label": "DEIN KÖRPER", "titel": "DER\nANGSTMUSKEL", "pfeil": "vereinfachte Darstellung"},
+   "hook": "Er sitzt tief in deiner Hüfte. Und er spannt an, bevor du überhaupt merkst, dass du Stress hast."
+  },
+  "slides": [
+   {
+    "icon": "bone",
+    "title": "Der Psoas. Nie gehört?",
+    "body": "Ging mir auch so. Der Psoas verbindet deine **Lendenwirbelsäule mit deinen Beinen.** Er ist einer der tiefsten Muskeln, die du hast.\n\nUnd er hat einen Job, den kaum jemand kennt: Wenn dein Körper Gefahr wittert, zieht er dich ein Stück zusammen. **Bereit zum Wegrennen oder Einrollen.**\n\nDeshalb nennen ihn manche den Angstmuskel."
+   },
+   {
+    "typ": "liste",
+    "title": "Wenn er dauernd anspannt, merkst du das oft so",
+    "items": [
+     ["sleeping_face", "Du liegst im Bett und **kommst trotzdem nicht runter**"],
+     ["footprints", "Deine Hüfte fühlt sich **fest an**, egal wie viel du dehnst"],
+     ["anxious_face_with_sweat", "Du bist **innerlich auf dem Sprung**, auch wenn nichts los ist"],
+     ["couch_and_lamp", "Langes Sitzen macht alles **noch schlimmer**"]
+    ]
+   },
+   {
+    "icon": "herb",
+    "title": "Was mir geholfen hat",
+    "body": "Nicht noch mehr dehnen. Sondern meinem Körper zeigen, dass er **loslassen darf.**\n\nLeg dich auf den Rücken, Füße aufgestellt, Knie fallen leicht nach außen. Atme langsam in den Bauch. **Zwei, drei Minuten.**\n\nManchmal fangen die Beine leicht an zu zittern. Das ist bei vielen ein gutes Zeichen: Anspannung darf raus.\n\nWenn du Schmerzen hast, lass das bitte ärztlich abklären."
+   }
+  ],
+  "cta": {"frage": "Spürst du deine Hüfte **gerade jetzt?**", "foto": "wiese.jpg"}
+ },
+ "N26_Der_Stresskiefer": {
+  "title": "Der Stresskiefer",
+  "caption": "ich hab nachts jahrelang die zähne zusammengebissen und dachte, das ist halt so 🙃 beißt du gerade auch zusammen? #kiefer #zähneknirschen #nervensystem #stress #anspannung",
+  "cover": {
+   "art": {"type": "koerper", "zone": "kiefer", "label": "DEIN KÖRPER", "titel": "DER\nSTRESSKIEFER", "pfeil": "vereinfachte Darstellung"},
+   "hook": "Check mal kurz: Liegen deine Zähne gerade aufeinander? Dann lies weiter."
+  },
+  "slides": [
+   {
+    "icon": "grimacing_face",
+    "title": "Dein Kiefer hält fest, was du nicht sagst",
+    "body": "Der Kiefer ist eine der Stellen, an denen Stress am schnellsten **sichtbar wird.**\n\nWut runterschlucken. Zähne zusammenbeißen und durchziehen. Lächeln, obwohl du eigentlich Nein sagen willst.\n\nDein Körper macht das mit. Und wenn das jahrelang so geht, **vergisst der Kiefer, wie Loslassen geht.**"
+   },
+   {
+    "typ": "liste",
+    "title": "Typische Zeichen für einen Stresskiefer",
+    "items": [
+     ["alarm_clock", "Du wachst auf und dein Kiefer ist **schon müde**"],
+     ["exploding_head", "Kopfschmerzen an den **Schläfen**"],
+     ["ear", "Druck oder Ziehen **rund ums Ohr**"],
+     ["face_exhaling", "Du merkst tagsüber: **Zähne liegen aufeinander**"]
+    ]
+   },
+   {
+    "icon": "face_exhaling",
+    "title": "Mini-Übung für zwischendurch",
+    "body": "Lippen locker zusammen, **Zähne auseinander.** Zunge liegt entspannt am Gaumen.\n\nDann einmal lang ausatmen, als würdest du seufzen. Gern mit Ton.\n\nKlingt albern, aber genau das signalisiert deinem Nervensystem: **Gerade ist keine Gefahr.**\n\nBei starkem Knirschen oder Schmerzen lohnt sich ein Blick vom Zahnarzt."
+   }
+  ],
+  "cta": {"frage": "Liegen deine Zähne **gerade aufeinander?**", "foto": "balkon.jpg"}
+ }
+}

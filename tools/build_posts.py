@@ -10,7 +10,7 @@ Regeln (Mike):
 Aufruf: python3 tools/build_posts.py tools/specs_X.json <datum>
 Spec-Beispiel: tools/specs_v2_beispiel.json
 Folientypen: text, liste, vergleich, diagramm, bild
-Cover-Grafik ("art"): vs, icons, diagramm, bild
+Cover-Grafik ("art"): vs, icons, diagramm, bild, koerper (ab 11.12.: T3 Körper-Cover, Kopie Outlier @danielotmar_official „DER STRESS MUSKEL“)
 Diagramme: toleranzfenster, stresskurve, zustaende, balken
 Icons: Dateiname ohne .png aus tools/icons (Fluent 3D Emoji, MIT).
 """
@@ -216,8 +216,77 @@ def grafik(fn, w, h):
     return box
 
 
+def koerper(zone, w, h):
+    """Schematische Körper-Silhouette (vereinfacht, kein Anatomiebild) mit leuchtender Zone."""
+    S = 2
+    im = Image.new('RGBA', (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    cx = w * S // 2; u = h * S / 100.0
+    body = (226, 214, 200, 255)
+    d.ellipse([cx - 9*u, 2*u, cx + 9*u, 21*u], fill=body)                     # Kopf
+    d.rectangle([cx - 4*u, 19*u, cx + 4*u, 25*u], fill=body)                  # Hals
+    d.polygon([(cx - 19*u, 26*u), (cx + 19*u, 26*u), (cx + 15*u, 58*u), (cx - 15*u, 58*u)], fill=body)  # Rumpf
+    d.rounded_rectangle([cx - 19*u, 24*u, cx + 19*u, 32*u], int(4*u), fill=body)
+    def limb(pts, wd):
+        d.line(pts, fill=body, width=int(wd), joint='curve')
+        for (x, y) in pts:
+            d.ellipse([x - wd/2, y - wd/2, x + wd/2, y + wd/2], fill=body)
+    for sx in (-1, 1):                                                          # Arme
+        limb([(cx + sx*17*u, 29*u), (cx + sx*23*u, 50*u), (cx + sx*25*u, 68*u)], 6.5*u)
+    d.polygon([(cx - 15*u, 57*u), (cx + 15*u, 57*u), (cx + 17*u, 66*u), (cx - 17*u, 66*u)], fill=body)  # Becken
+    for sx in (-1, 1):                                                          # Beine
+        limb([(cx + sx*9*u, 64*u), (cx + sx*10.5*u, 96*u)], 11*u)
+    for k in range(13):                                                         # Wirbelsäule
+        y = 27*u + k*2.6*u
+        d.rounded_rectangle([cx - 1.6*u, y, cx + 1.6*u, y + 1.8*u], int(0.6*u), fill=(196, 180, 164, 255))
+    glow = Image.new('RGBA', im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
+    col = ACC + (255,)
+    if zone == 'psoas':
+        for sx in (-1, 1):
+            g.line([(cx + sx*1*u, 46*u), (cx + sx*6*u, 58*u), (cx + sx*10*u, 69*u)], fill=col, width=int(4*u), joint='curve')
+    elif zone == 'zwerchfell':
+        g.arc([cx - 17*u, 36*u, cx + 17*u, 56*u], 180, 360, fill=col, width=int(3*u))
+    elif zone == 'kiefer':
+        g.arc([cx - 8*u, 6*u, cx + 8*u, 21*u], 20, 160, fill=col, width=int(2.4*u))
+    elif zone == 'nacken':
+        g.line([(cx - 10*u, 25*u), (cx, 20*u), (cx + 10*u, 25*u)], fill=col, width=int(3.5*u), joint='curve')
+    im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(3*u)))
+    im.alpha_composite(glow)
+    if zone in ('kiefer', 'nacken'):
+        im = im.crop((int(cx - 30*u), 0, int(cx + 30*u), int(60*u)))
+    return im.resize((w, h), Image.LANCZOS)
+
+
+def cover_koerper(spec):
+    """T3 Körper-Cover: Label-Pille, riesiger Titel in Versalien, Unterzeile, Körpergrafik mit Zone."""
+    im = base(); d = ImageDraw.Draw(im); art = spec['art']
+    lab = art.get('label', 'DEIN KÖRPER'); fl = F('Bold', 34)
+    lw = d.textlength(lab, font=fl)
+    d.rounded_rectangle([W/2 - lw/2 - 34, 150, W/2 + lw/2 + 34, 214], 32, outline=ACC, width=3)
+    d.text((W/2 - lw/2, 160), lab, font=fl, fill=ACC)
+    y = 250
+    for ln in art['titel'].split('\n'):
+        ft = F('ExtraBold', 132)
+        while d.textlength(ln, font=ft) > W - 120: ft = F('ExtraBold', ft.size - 6)
+        tw = d.textlength(ln, font=ft); d.text((W/2 - tw/2, y), ln, font=ft, fill=DARK); y += int(ft.size * 1.08)
+    y += 40
+    size, _ = fit(d, spec['hook'], TW, 200, [50, 46, 42], headline, weight='SemiBold')
+    y = headline(d, X0, y, spec['hook'], size, TW, color=GREY, weight='SemiBold') + 40
+    gh = 1570 - y
+    ratio = 1.0 if art['zone'] in ('kiefer', 'nacken') else 0.62
+    k = koerper(art['zone'], int(gh * ratio), gh)
+    im.alpha_composite(k, ((W - k.width) // 2, y))
+    d = ImageDraw.Draw(im)
+    if art.get('pfeil'):
+        d.text((X0, 1600), art['pfeil'], font=F('SemiBold', 30), fill=LIGHT)
+    d.text((W - X0 - 150, 1600), 'swipe', font=F('SemiBold', 36), fill=ACC)
+    arrow(d, W - X0 - 30, 1626, ACC, 30)
+    return im
+
+
 # ---------- Folien ----------
 def cover(spec):
+    if spec.get('art', {}).get('type') == 'koerper':
+        return cover_koerper(spec)
     im = base(); d = ImageDraw.Draw(im)
     art = spec.get('art', {'type': 'icons', 'icons': ['brain']})
     gy0, gy1 = 240, 1000
