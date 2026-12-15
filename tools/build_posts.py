@@ -10,7 +10,7 @@ Regeln (Mike):
 Aufruf: python3 tools/build_posts.py tools/specs_X.json <datum>
 Spec-Beispiel: tools/specs_v2_beispiel.json
 Folientypen: text, liste, vergleich, diagramm, bild
-Cover-Grafik ("art"): vs, icons, diagramm, bild, koerper (ab 11.12.: T3 Körper-Cover, Kopie Outlier @danielotmar_official „DER STRESS MUSKEL“)
+Cover-Grafik ("art"): vs, icons, diagramm, bild, koerper (ab 11.12.: T3 Körper-Cover, Kopie Outlier @danielotmar_official „DER STRESS MUSKEL“; ab 15.12. T5: vorzeile/nachzeile + Zonen kopf/alle, Serien-Label „KÖRPER | 1/3“, Kopie @hokibalance)
 Diagramme: toleranzfenster, stresskurve, zustaende, balken
 Icons: Dateiname ohne .png aus tools/icons (Fluent 3D Emoji, MIT).
 """
@@ -249,9 +249,18 @@ def koerper(zone, w, h):
         g.arc([cx - 8*u, 6*u, cx + 8*u, 21*u], 20, 160, fill=col, width=int(2.4*u))
     elif zone == 'nacken':
         g.line([(cx - 10*u, 25*u), (cx, 20*u), (cx + 10*u, 25*u)], fill=col, width=int(3.5*u), joint='curve')
+    elif zone == 'kopf':  # T5 (15.12.): Kopf/Gedanken, Ring um den Kopf
+        g.ellipse([cx - 12*u, -1*u, cx + 12*u, 24*u], outline=col, width=int(2.4*u))
+    elif zone == 'alle':  # T5 (15.12.): Ganzkörper, mehrere Stresszonen gleichzeitig
+        g.arc([cx - 8*u, 6*u, cx + 8*u, 21*u], 20, 160, fill=col, width=int(2.4*u))
+        for sx in (-1, 1):
+            g.line([(cx + sx*6*u, 26*u), (cx + sx*17*u, 28*u)], fill=col, width=int(3*u))
+        g.arc([cx - 17*u, 36*u, cx + 17*u, 56*u], 180, 360, fill=col, width=int(3*u))
+        for sx in (-1, 1):
+            g.line([(cx + sx*1*u, 48*u), (cx + sx*6*u, 58*u), (cx + sx*10*u, 69*u)], fill=col, width=int(3*u), joint='curve')
     im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(3*u)))
     im.alpha_composite(glow)
-    if zone in ('kiefer', 'nacken'):
+    if zone in ('kiefer', 'nacken', 'kopf'):
         im = im.crop((int(cx - 30*u), 0, int(cx + 30*u), int(60*u)))
     return im.resize((w, h), Image.LANCZOS)
 
@@ -264,15 +273,21 @@ def cover_koerper(spec):
     d.rounded_rectangle([W/2 - lw/2 - 34, 150, W/2 + lw/2 + 34, 214], 32, outline=ACC, width=3)
     d.text((W/2 - lw/2, 160), lab, font=fl, fill=ACC)
     y = 250
+    if art.get('vorzeile'):  # T5: „So fühlt sich“ klein über dem Versalien-Titel (Kopie hōki)
+        fv = F('Bold', 64); tw = d.textlength(art['vorzeile'], font=fv)
+        d.text((W/2 - tw/2, y), art['vorzeile'], font=fv, fill=DARK); y += 84
     for ln in art['titel'].split('\n'):
         ft = F('ExtraBold', 132)
         while d.textlength(ln, font=ft) > W - 120: ft = F('ExtraBold', ft.size - 6)
         tw = d.textlength(ln, font=ft); d.text((W/2 - tw/2, y), ln, font=ft, fill=DARK); y += int(ft.size * 1.08)
+    if art.get('nachzeile'):
+        fv = F('Bold', 64); tw = d.textlength(art['nachzeile'], font=fv)
+        d.text((W/2 - tw/2, y), art['nachzeile'], font=fv, fill=DARK); y += 84
     y += 40
     size, _ = fit(d, spec['hook'], TW, 200, [50, 46, 42], headline, weight='SemiBold')
     y = headline(d, X0, y, spec['hook'], size, TW, color=GREY, weight='SemiBold') + 40
     gh = 1570 - y
-    ratio = 1.0 if art['zone'] in ('kiefer', 'nacken') else 0.62
+    ratio = 1.0 if art['zone'] in ('kiefer', 'nacken', 'kopf') else 0.62
     k = koerper(art['zone'], int(gh * ratio), gh)
     im.alpha_composite(k, ((W - k.width) // 2, y))
     d = ImageDraw.Draw(im)

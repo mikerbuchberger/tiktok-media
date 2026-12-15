@@ -5,6 +5,7 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 
 ## Aktuelle Regeln (gelten, bis die Auswertung etwas anderes ergibt)
 - ⚠️ 11.12.: BLOCKER Metricool-Kontolimit. Seit 09.12. 12:30 sind ALLE TikTok-Posts mit „You have reached your Metricool account limit“ gescheitert (N20, N15, N16, N17, N18). Letzter echter TikTok-Post: N19 am 09.12. 07:30. Mike muss den Metricool-Tarif hochstufen (oder das Limit läuft ab). Bis dahin nichts Neues in Metricool einplanen, sondern vorher prüfen: getScheduledPosts → Status ERROR?
+- 15.12. (Auswertung): TikTok seit 6 Tagen ohne Post (letzter: N19 09.12.), Facebook seit 4 Tagen ohne Post (letzter Reel 11.12.). Das kostet mehr als jedes Format. Mike muss Metricool hochstufen. Sobald es geht: ZUERST T5-Serie N27→N28→N29 (je 07:30, 3 Tage am Stück), danach N25/N26 (T3), dann N15–N24.
 - 15.12.: Unverändert (letzte 5 Metricool-Posts ERROR Kontolimit, nichts in 14 Tagen geplant, kein Foto-Cover, videos/ leer). Nichts eingeplant.
 - 14.12.: Unverändert. Keine neuen Metricool-Posts seit 11.12., letzte 5 alle ERROR (Kontolimit), nichts in den nächsten 14 Tagen geplant (also auch kein Foto-Cover). videos/ leer. Nichts eingeplant.
 - 13.12.: Weiterhin blockiert (keine neuen Metricool-Posts seit 11.12., letzte 5 alle ERROR). Autopilot plant nichts in Metricool, bis Mike Bescheid gibt. Ordner 05_TIKTOK_FACEBOOK/videos leer, Facebook-Folien und X-Texte pausiert → heute nichts eingeplant.
@@ -17,6 +18,8 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 - Schwelle: Hat ein Format nach 3–4 Posts im Schnitt unter 300 Aufrufe (TikTok) → Format ändern, nicht nur das Thema.
 
 ## Läuft gerade (Tests)
+- 15.12.2026 T5 Serien-Hook „So fühlt sich DAUERSTRESS an“ mit Label „KÖRPER | 1/3“, „KOPF | 2/3“, „ALLTAG | 3/3“. Kopie Outlier @hokibalance „So fühlt sich eine ANGSTSTÖRUNG an – Körper | 1/3“ (286,7 Tsd. = 12× Median 24 Tsd., 4.406 Saves, 1.830 Shares). Idee: Serie erzeugt Profilbesuche + „Teil 2?“-Neugier, Erkennungs-Liste statt Erklärung. Posts N27, N28, N29 (bereit, 5 Folien, Körper-Cover mit vorzeile/nachzeile, Zonen alle/kopf/zwerchfell). Bewerten nach den 3 Posts gegen v2 (Median 393): Erfolg = Schnitt ≥ 600 oder Teil 2/3 über Teil 1 (Serieneffekt).
+- 15.12.2026 T6 (wartet auf Clip von Mike) Talking-Head-Serie „Teil 1/3“ wie hōki: Mike erzählt 60–90 Sek. eigene Geschichte („Ich war jahrelang im Dauerstress und dachte, das bin ich“), Text-Hook groß im Bild, Serien-Label. Für TikTok UND Facebook-Reel.
 - 11.12.2026 T3 Körper-Cover: Label-Pille „DEIN KÖRPER“, riesiger Titel in Versalien („DER ANGSTMUSKEL“, „DER STRESSKIEFER“), Körpergrafik mit leuchtender Zone, 5 Folien. Kopie Outlier @danielotmar_official „DER STRESS MUSKEL – Dein Patient atmet nur in die Brust“ (Folienpost, 16,4 Tsd. = 13,7× sein Median 1,2 Tsd.). Posts N25, N26 (bereit), als Nächstes vor N21–N24 einplanen, sobald Metricool wieder geht. Serie möglich: Nacken, Zwerchfell. Cover-Typ `koerper` in build_posts.py (zone: psoas, kiefer, zwerchfell, nacken). Bewerten nach 3 Posts gegen v2 (Median 381).
 - 11.12.2026 T4 Facebook nur Reels: Mikes Videos (Talking Head, Qigong) als Facebook-Reel, gern mit Kommentar-Stichwort (MUSTER/QIGONG). Ausreißer „Du hast die Kontrolle über deinen inneren Zustand“ (05.12., 4.814 Aufrufe, 14 Likes) als Vorlage: ruhiges Statement, Status/Gelassenheit, kein Erklärvideo. Dieses Video auch auf TikTok bringen, sobald Metricool wieder geht.
 - 08.12.2026 T1 Kurz-POV (3 Folien): N19 383 Aufrufe (bester v2-Post, gleichauf mit N13). N24 bereit. Noch 1–2 Posts bis zur Bewertung.
@@ -24,6 +27,13 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 - 07.12.2026: Folien v2 (Grafik-Cover, Listen, Gegenüberstellungen) laufen. Facebook über Meta direkt.
 
 ## Learnings (neueste oben, mit Zahlen)
+### Auswertung 15.12.2026 (Zeitraum 01.–15.12., Metricool)
+- WICHTIGSTES: Seit 09.12. kein TikTok-Post (Metricool „account limit“, 6 Posts ERROR), seit 11.12. auch kein Facebook-Post. Reichweite in der Zeit: 0. TikTok-Follower 4.735 → 4.734 (−5 am 12.12.), Facebook 542 → 543.
+- TikTok Folien v2 (3 Posts): N19 „Faul oder Sparmodus?“ 404, N13 „3 Gänge“ 393, N14 „Außen ruhig, innen Sturm“ 240. Median 393, Schnitt 346 → über 300, bleibt. T1 Kurz-POV (N19) bester v2-Post.
+- TikTok Folien alt (11 normal ausgespielt): Median 355 (226–465). Bester gesamt: „Stress oder Burnout?“ 465, „Zustand Nervensystem“ 456, „Was dich an anderen nervt“ 426 (15 Likes). Schlechteste: Atmung 226 und 269 → Atem-Themen weiter meiden. N04 (Browser-Test 10:06) 12.
+- TikTok Video (1 im Zeitraum): „Selbstoptimierung“ 256. Kommentare/Shares weiter fast 0, Saves meldet Metricool nicht.
+- Facebook Reels (24): Median ≈ 211. Ausreißer weiter nur „Du hast die Kontrolle über deinen inneren Zustand“ 4.814 und Qigong im Nebel 1.007. Lange Text-Captions (Muster/Beziehung 223, Ablehnung 208) bringen nicht mehr als kurze.
+- Facebook Folien-Alben (16): Median 37 Impressionen (8–55) → tot. FB-X-Text-Loops 8–23 → tot.
 ### Auswertung 11.12.2026 (Zeitraum 27.11.–11.12., Metricool)
 - WICHTIGSTES: TikTok seit 09.12. 07:30 ohne neuen Post. 5 eingeplante Folienposts sind am Metricool-Kontolimit gescheitert. Der Autopilot hat sie in queue.json als „geplant“ geführt, ohne zu prüfen.
 - TikTok Folien v2 (3 Posts): N19 „Faul oder im Sparmodus?“ (T1, 3 Folien) 383, N13 „3 Gänge“ 381, N14 „Außen ruhig, innen Sturm“ 234. Median 381, Schnitt 333 → knapp über 300, bleibt, aber Cover wird getestet (T3).
@@ -46,6 +56,12 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 - Mac/eingebauter Browser war offline: Meta-Insights und TikTok-Profil nicht direkt gelesen.
 
 ## Ideen-Backlog aus Konkurrenz/Outlier-Recherche
+Recherche 15.12. (eingebauter Browser, TikTok-Profile, nur gelesen; Faktor = Aufrufe / Median der sichtbaren ~16–20 Posts):
+- @hokibalance (16,1 Tsd. Follower, Median ≈ 24 Tsd.): Talking Head 94 Sek., Text im Bild „So fühlt sich eine ANGSTSTÖRUNG an“ + Label „Körper | 1/3“, Caption mit eigener Geschichte („6 Jahre selbst“) und „Teil 1 von 3“: 286,7 Tsd. (12×), 15 Tsd. Likes, 411 Kommentare, 4.406 Saves. Teil 2/3 mit 155 Tsd. und 143 Tsd. (6×). Auch seine Serie „Part X: Angstsymptome einfach erklärt“ (Kribbeln in den Händen 95,5 Tsd. = 4×). → umgesetzt als T5 (Folien) + T6 (Video, braucht Mike).
+- @elisa.mnzi (Median ≈ 1,1 Tsd.): Selfie-Video 49 Sek., Text „meine Geheimwaffe No. 1 gegen Overthinking“, Caption „stell dir mal selber diese Frage“: 22,3 Tsd. (20×), 615 Saves. → Hook „Meine Geheimwaffe Nr. 1 gegen …“ als Folien-Hook testen (z. B. gegen Grübeln abends).
+- @jelenakonni (112 Tsd. Follower, Median ≈ 5,7 Tsd.): Storytime-Video 3:21 ohne Text, 118,7 Tsd. (20×). Läuft gerade Serie „Tag X/24“ (Adventskalender, je 3–16 Tsd.). → Idee: „Tag X/14 bis Silvester – 1 Nervensystem-Gewohnheit pro Tag“ als Mini-Serie (3 Folien je Tag), ab 18.12.
+- Nicht übertragbar: @tom.melchizedek (Verschwörung/Spiritualität), @blooming.blonde (Beauty).
+
 Recherche 11.12. (eingebauter Browser, TikTok-Profile, nur gelesen; Faktor = Aufrufe / Median der letzten ~18 Posts des Accounts):
 - @danielotmar_official (Median 1,2 Tsd.): Folienpost „DER STRESS MUSKEL – Dein Patient atmet nur in die Brust. Schau genauer hin.“ 16,4 Tsd. (13,7×). Großer Versalien-Titel + Anatomie-Grafik → umgesetzt als T3. Außerdem Video „Kommentiere mit ‚Trauma‘, wenn du erkennen willst, wo körperlicher Druck ein Symbol für unterdrückte Gefühle ist“ 940 Tsd. (785×): Kommentar-Stichwort + Körperkarte. → Idee: Mike-Video „Wo dein Körper Stress festhält“ mit Kommentar MUSTER.
 - @emiliaplock (Median 4,7 Tsd.): Selfie-Video, 1 Satz Text „Hört auf cool zu sein & fangt an echt zu sein“, Caption „Wichtig“, 58 Tsd. (12×, 542 Saves). Ihr größter: „Weil du es immer geschafft hast“ 1,3 Mio. → Idee: Mike filmt 5 Sek. Gesicht/Blick, 1 Satz Text („Du bist nicht faul. Du bist erschöpft.“). Braucht Clip von Mike.

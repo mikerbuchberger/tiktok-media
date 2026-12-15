@@ -1,0 +1,95 @@
+{
+ "N27_So_fuehlt_sich_Dauerstress_an_1_Koerper": {
+  "title": "So fühlt sich Dauerstress an (1/3 Körper)",
+  "caption": "teil 1 von 3. ich hab jahrelang gedacht, das ist halt mein körper 🙃 welche davon kennst du? teil 2 folgt #dauerstress #nervensystem #stress #anspannung #körperwissen",
+  "cover": {
+   "art": {"type": "koerper", "zone": "alle", "label": "KÖRPER | 1/3", "vorzeile": "So fühlt sich", "titel": "DAUERSTRESS", "nachzeile": "im Körper an", "pfeil": "vereinfachte Darstellung"},
+   "hook": "Viele halten das jahrelang für ihre normale Grundeinstellung."
+  },
+  "slides": [
+   {
+    "icon": "anxious_face_with_sweat",
+    "title": "Ich dachte echt, das bin halt ich",
+    "body": "Fester Nacken. Kiefer zusammengebissen. Flacher Atem. Ein Bauch, der nie richtig locker ist.\n\nIch hab das jahrelang für **meine normale Grundeinstellung** gehalten.\n\nWar es aber nicht. Das war mein Nervensystem, das **nie aus dem Alarm rauskam.**"
+   },
+   {
+    "typ": "liste",
+    "title": "So zeigt sich Dauerstress oft im Körper",
+    "items": [
+     ["grimacing_face", "Kiefer und Schultern sind **immer leicht angespannt**"],
+     ["lungs", "Du atmest **hoch in die Brust**, kaum in den Bauch"],
+     ["anatomical_heart", "Herz klopft schneller, **obwohl nichts los ist**"],
+     ["sleeping_face", "Du bist müde, aber **kommst abends nicht runter**"]
+    ]
+   },
+   {
+    "icon": "herb",
+    "title": "Das Gute daran",
+    "body": "Dein Körper macht nichts falsch. Er **schützt dich**, nur eben dauerhaft.\n\nUnd was er gelernt hat, kann er auch wieder verlernen. Nicht mit noch mehr Disziplin, sondern indem er **immer wieder Sicherheit erlebt.**\n\nWenn Beschwerden bleiben, lass sie bitte ärztlich abklären.\n\nTeil 2: **So fühlt sich Dauerstress im Kopf an.**"
+   }
+  ],
+  "cta": {"frage": "Welche davon **kennst du von dir?**", "foto": "wiese.jpg"}
+ },
+ "N28_So_fuehlt_sich_Dauerstress_an_2_Kopf": {
+  "title": "So fühlt sich Dauerstress an (2/3 Kopf)",
+  "caption": "teil 2 von 3. nummer 3 hab ich jahrelang für meine persönlichkeit gehalten 😅 wie ist das bei dir? #dauerstress #nervensystem #overthinking #grübeln #mentalegesundheit",
+  "cover": {
+   "art": {"type": "koerper", "zone": "kopf", "label": "KOPF | 2/3", "vorzeile": "So fühlt sich", "titel": "DAUERSTRESS", "nachzeile": "im Kopf an", "pfeil": "vereinfachte Darstellung"},
+   "hook": "Du bist nicht chaotisch oder zu empfindlich. Dein Nervensystem ist im Alarm."
+  },
+  "slides": [
+   {
+    "icon": "cyclone",
+    "title": "Der Kopf hört einfach nicht auf",
+    "body": "Du liegst im Bett und gehst Gespräche von heute nochmal durch. Und die von morgen gleich mit.\n\nDas fühlt sich an wie Nachdenken. Ist aber oft dein Nervensystem, das **nach Gefahren sucht.**\n\nEin Gehirn im Alarm will alles **unter Kontrolle haben.**"
+   },
+   {
+    "typ": "liste",
+    "title": "So zeigt sich Dauerstress oft im Kopf",
+    "items": [
+     ["thought_balloon", "Gedanken **springen** von einer Sorge zur nächsten"],
+     ["light_bulb", "Du **vergisst Dinge**, die dir sonst nie entgehen"],
+     ["exploding_head", "Kleinigkeiten bringen dich **sofort auf 180**"],
+     ["mobile_phone", "Du greifst ständig zum Handy, um **nicht fühlen zu müssen**"]
+    ]
+   },
+   {
+    "icon": "face_exhaling",
+    "title": "Was da hilft",
+    "body": "Nicht noch ein Gedanke, der den anderen widerlegt.\n\nSondern runter in den Körper: **Füße spüren, lang ausatmen**, kurz merken, wo du gerade bist.\n\nDer Kopf wird ruhiger, wenn der Körper merkt: **Gerade ist keine Gefahr.**\n\nTeil 3: **So fühlt sich Dauerstress im Alltag an.**"
+   }
+  ],
+  "cta": {"frage": "Was davon **macht dein Kopf auch?**", "foto": "balkon.jpg"}
+ },
+ "N29_So_fuehlt_sich_Dauerstress_an_3_Alltag": {
+  "title": "So fühlt sich Dauerstress an (3/3 Alltag)",
+  "caption": "teil 3 von 3. bei nummer 2 hab ich mich selbst erwischt 🫠 erkennst du dich wieder? #dauerstress #nervensystem #erschöpfung #innerearbeit #muster",
+  "cover": {
+   "art": {"type": "koerper", "zone": "zwerchfell", "label": "ALLTAG | 3/3", "vorzeile": "So fühlt sich", "titel": "DAUERSTRESS", "nachzeile": "im Alltag an", "pfeil": "vereinfachte Darstellung"},
+   "hook": "Von außen wirkt alles okay. Von innen ist es ein Marathon ohne Ziel."
+  },
+  "slides": [
+   {
+    "icon": "hourglass_not_done",
+    "title": "Alles fühlt sich an wie ein To-do",
+    "body": "Selbst schöne Sachen. Das Treffen mit Freunden. Der freie Sonntag.\n\nDu funktionierst, aber du bist **nicht wirklich da.**\n\nDas ist kein Charakterfehler. Dein Nervensystem hat einfach **keinen Puffer mehr.**"
+   },
+   {
+    "typ": "liste",
+    "title": "So zeigt sich Dauerstress oft im Alltag",
+    "items": [
+     ["couch_and_lamp", "Pausen machen dich **unruhig statt ruhig**"],
+     ["briefcase", "Du sagst Ja, obwohl du **eigentlich nicht mehr kannst**"],
+     ["hot_beverage", "Ohne Kaffee geht morgens **gar nichts**"],
+     ["red_heart", "Für Menschen, die dir wichtig sind, hast du **kaum noch Geduld**"]
+    ]
+   },
+   {
+    "icon": "seedling",
+    "title": "Der erste Schritt",
+    "body": "Nicht dein ganzes Leben umkrempeln.\n\nSondern einmal am Tag kurz innehalten und fragen: **Wie geht es meinem Körper gerade?**\n\nGenau da fängt Regulation an. Klein, aber jeden Tag.\n\nWenn du merkst, du kommst allein nicht raus: Genau dabei begleite ich Menschen."
+   }
+  ],
+  "cta": {"frage": "Welcher Teil war **am meisten du?**", "foto": "sonnenaufgang.jpg"}
+ }
+}
