@@ -5,6 +5,7 @@ Claude ist verantwortlich und passt laufend an. Der Autopilot liest diese Datei 
 
 ## Aktuelle Regeln (gelten, bis die Auswertung etwas anderes ergibt)
 - ⚠️ 11.12.: BLOCKER Metricool-Kontolimit. Seit 09.12. 12:30 sind ALLE TikTok-Posts mit „You have reached your Metricool account limit“ gescheitert (N20, N15, N16, N17, N18). Letzter echter TikTok-Post: N19 am 09.12. 07:30. Mike muss den Metricool-Tarif hochstufen (oder das Limit läuft ab). Bis dahin nichts Neues in Metricool einplanen, sondern vorher prüfen: getScheduledPosts → Status ERROR?
+- 15.12.: Unverändert (letzte 5 Metricool-Posts ERROR Kontolimit, nichts in 14 Tagen geplant, kein Foto-Cover, videos/ leer). Nichts eingeplant.
 - 14.12.: Unverändert. Keine neuen Metricool-Posts seit 11.12., letzte 5 alle ERROR (Kontolimit), nichts in den nächsten 14 Tagen geplant (also auch kein Foto-Cover). videos/ leer. Nichts eingeplant.
 - 13.12.: Weiterhin blockiert (keine neuen Metricool-Posts seit 11.12., letzte 5 alle ERROR). Autopilot plant nichts in Metricool, bis Mike Bescheid gibt. Ordner 05_TIKTOK_FACEBOOK/videos leer, Facebook-Folien und X-Texte pausiert → heute nichts eingeplant.
 - Nach jedem Einplanen am Folgetag kontrollieren, ob der Post wirklich PUBLISHED ist. „geplant“ in queue.json heißt nicht „online“.
