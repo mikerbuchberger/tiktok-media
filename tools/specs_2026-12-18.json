@@ -1,0 +1,86 @@
+{
+ "N30_Coach_bewertet_Abendroutine": {
+  "title": "Nervensystem-Coach bewertet: Deine Abendroutine",
+  "caption": "ich hab fast alles davon selbst jahrelang gemacht 😅 was soll ich als nächstes bewerten? 👇 #nervensystem #abendroutine #schlaf #stress #abschalten",
+  "cover": {
+   "art": {"type": "bewertung", "label": "NERVENSYSTEM-COACH BEWERTET", "titel": "DEINE\nABENDROUTINE", "icons": ["mobile_phone", "wine_glass", "television", "person_walking"]},
+   "hook": "Was dein Nervensystem abends wirklich runterbringt.",
+   "sub": "Ehrliche Noten von 1 bis 10."
+  },
+  "slides": [
+   {
+    "typ": "bewertung", "icon": "mobile_phone", "score": 2,
+    "title": "Im Bett noch scrollen",
+    "urteil": "Leider fast nutzlos",
+    "body": "Fühlt sich an wie Abschalten. Ist es aber nicht.\n\nDein Kopf kriegt bis zur letzten Minute **neue Reize, News und Vergleiche.** Dein Nervensystem bleibt auf Empfang.\n\nIch hab das jahrelang gemacht und mich gewundert, warum ich **müde, aber wach** im Bett lag."
+   },
+   {
+    "typ": "bewertung", "icon": "wine_glass", "score": 3,
+    "title": "Ein Glas Wein zum Runterkommen",
+    "urteil": "Fühlt sich gut an, hält nicht",
+    "body": "Der Wein macht die Anspannung **leiser**, aber nicht weg. Eher ein Lautstärkeregler als eine Lösung.\n\nUnd viele schlafen danach **unruhiger**, obwohl sie schneller einschlafen.\n\nKein Drama ab und zu. Nur als **tägliches Ritual** zum Runterkommen eher schwach."
+   },
+   {
+    "typ": "bewertung", "icon": "television", "score": 5,
+    "title": "Serie bis die Augen zufallen",
+    "urteil": "Okay, aber kein Reset",
+    "body": "Eine Folge zum Lachen? Völlig okay.\n\nDrei Folgen Thriller hintereinander? Dein Körper fiebert mit, als wär's echt. **Puls und Anspannung gehen eher hoch.**\n\nMein Tipp: Was Ruhiges und **eine feste letzte Folge.**"
+   },
+   {
+    "typ": "bewertung", "icon": "person_walking", "score": 8,
+    "title": "10 Minuten raus, ohne Handy",
+    "urteil": "Unterschätzt",
+    "body": "Gehen im eigenen Tempo, Blick in die Weite, frische Luft. Das signalisiert deinem Körper ziemlich direkt: **Gerade ist keine Gefahr.**\n\nKeine Musik, kein Podcast. Einfach **gehen und den Tag nachklingen lassen.**\n\nKlingt banal. Wirkt oft mehr als jede App."
+   },
+   {
+    "typ": "bewertung", "icon": "couch_and_lamp", "score": 9,
+    "title": "Licht runter + 3 Minuten abschütteln",
+    "urteil": "Mein Favorit",
+    "body": "Eine Stunde vorm Schlafen **Licht dimmen.** Dann kurz Arme, Beine, Schultern ausschütteln, als würdest du Wasser abschütteln.\n\nTiere machen das nach Stress ganz automatisch. Dein Körper kann **Anspannung so loslassen**, statt sie mit ins Bett zu nehmen.\n\nDanach fällt das Runterkommen oft **viel leichter.**"
+   }
+  ],
+  "cta": {"frage": "Was soll ich **als Nächstes bewerten?**", "foto": "bett.jpg"}
+ },
+ "N31_Coach_bewertet_Anti_Stress_Tricks": {
+  "title": "Nervensystem-Coach bewertet: Deine Anti-Stress-Tricks",
+  "caption": "nummer 1 hab ich mir selbst jahrelang gesagt 🙃 was soll ich als nächstes bewerten? 👇 #nervensystem #stress #stressabbau #innerearbeit #mentalegesundheit",
+  "cover": {
+   "art": {"type": "bewertung", "label": "NERVENSYSTEM-COACH BEWERTET", "titel": "DEINE\nANTI-STRESS-\nTRICKS", "icons": ["flexed_biceps", "mobile_phone", "speech_balloon", "red_heart"]},
+   "hook": "Was wirklich hilft und was es schlimmer macht.",
+   "sub": "Ehrliche Noten von 1 bis 10."
+  },
+  "slides": [
+   {
+    "typ": "bewertung", "icon": "flexed_biceps", "score": 1,
+    "title": "„Reiß dich halt zusammen“",
+    "urteil": "Macht es schlimmer",
+    "body": "Hab ich mir selbst jahrelang gesagt.\n\nDas Problem: Dein Nervensystem hört **Druck** und schaltet noch eine Stufe höher. Du funktionierst, aber die Anspannung **staut sich nur auf.**\n\nZusammenreißen ist kein Runterfahren. Es ist **Deckel drauf.**"
+   },
+   {
+    "typ": "bewertung", "icon": "mobile_phone", "score": 2,
+    "title": "In jeder Pause aufs Handy",
+    "urteil": "Pause, die keine ist",
+    "body": "Fünf Minuten Pause, und du füllst sie mit **noch mehr Input.**\n\nDein Kopf kriegt nie einen Moment Leerlauf. Genau den bräuchte dein Nervensystem aber, um **kurz durchzuatmen.**\n\nVersuch mal: **eine Pause am Tag ganz ohne Bildschirm.**"
+   },
+   {
+    "typ": "bewertung", "icon": "person_running", "score": 5,
+    "title": "Noch härter trainieren, obwohl du platt bist",
+    "urteil": "Kommt drauf an",
+    "body": "Bewegung ist super gegen Stress. Wirklich.\n\nAber wenn du **eh schon leer** bist und dich trotzdem zum harten Workout zwingst, ist das für deinen Körper oft **einfach noch mehr Stress.**\n\nAn leeren Tagen lieber **sanft bewegen** statt auspowern."
+   },
+   {
+    "typ": "bewertung", "icon": "speech_balloon", "score": 8,
+    "title": "Jemanden anrufen, dem du vertraust",
+    "urteil": "Unterschätzt",
+    "body": "Eine vertraute Stimme, ein Lachen, jemand, der einfach zuhört.\n\nUnser Nervensystem beruhigt sich **über andere Menschen** oft schneller als allein. Das nennt man Co-Regulation.\n\nDu musst das **nicht alles allein** schaffen."
+   },
+   {
+    "typ": "bewertung", "icon": "red_heart", "score": 9,
+    "title": "Das Gefühl kurz fühlen statt wegdrücken",
+    "urteil": "Mein Favorit",
+    "body": "Hand auf die Brust oder den Bauch. **Wo spürst du es gerade?** Druck, Enge, Hitze?\n\nEinfach 90 Sekunden **dabei bleiben**, ohne es wegzumachen.\n\nKlingt komisch. Aber was du fühlen darfst, muss dein Körper **nicht mehr festhalten.** Das ist der Kern von dem, was ich mit Klienten mache."
+   }
+  ],
+  "cta": {"frage": "Was soll ich **als Nächstes bewerten?**", "foto": "wald.jpg"}
+ }
+}

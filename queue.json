@@ -250,10 +250,11 @@
    "folien": 7,
    "caption_tiktok": "das hat für mich echt viel erklärt. darum funktioniert atmen besser als sich gut zureden #vagusnerv #nervensystem #körperwissen #atmung #selbstregulation",
    "caption_facebook": "",
-   "status": "bereit",
+   "status": "alter_stil",
    "datum": "",
    "tiktok": "FEHLER: Metricool-Kontolimit, auf TikTok NICHT veröffentlicht (Check 11.12.) – neu einplanen, sobald Limit weg",
-   "facebook": "offen: Mac offline am 10.12. abends, Meta nicht erreichbar"
+   "facebook": "offen: Mac offline am 10.12. abends, Meta nicht erreichbar",
+   "grund": "18.12.: Atem-Thema (Atem-Posts 232/275, schwächste Gruppe) und lag 9 Tage. Nicht mehr einplanen."
   },
   {
    "id": "N18",
@@ -406,6 +407,32 @@
    "tiktok": "",
    "facebook": "",
    "test": "T5 Serie „So fühlt sich Dauerstress an“ 1/3–3/3 (Kopie @hokibalance „So fühlt sich eine ANGSTSTÖRUNG an – Körper 1/3“, 286,7 Tsd. = 12x Median). Als ERSTES einplanen, in Reihenfolge 1→2→3 an aufeinanderfolgenden Tagen 07:30."
+  },
+  {
+   "id": "N30",
+   "titel": "Nervensystem-Coach bewertet: Deine Abendroutine",
+   "ordner": "2026-12-18_N30_Coach_bewertet_Abendroutine",
+   "folien": 7,
+   "caption_tiktok": "ich hab fast alles davon selbst jahrelang gemacht 😅 was soll ich als nächstes bewerten? 👇 #nervensystem #abendroutine #schlaf #stress #abschalten",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": "",
+   "tiktok": "",
+   "facebook": "",
+   "test": "T7 „Nervensystem-Coach bewertet“ (Kopie @dr.michael.lorrain „Neurologe bewertet: Schlaf“, 533,7 Tsd. = 147x Median 3,6 Tsd.), 7 Folien, 1 Gewohnheit pro Folie mit Note /10. Direkt nach der T5-Serie einplanen (vor N25/N26)."
+  },
+  {
+   "id": "N31",
+   "titel": "Nervensystem-Coach bewertet: Deine Anti-Stress-Tricks",
+   "ordner": "2026-12-18_N31_Coach_bewertet_Anti_Stress_Tricks",
+   "folien": 7,
+   "caption_tiktok": "nummer 1 hab ich mir selbst jahrelang gesagt 🙃 was soll ich als nächstes bewerten? 👇 #nervensystem #stress #stressabbau #innerearbeit #mentalegesundheit",
+   "caption_facebook": "",
+   "status": "bereit",
+   "datum": "",
+   "tiktok": "",
+   "facebook": "",
+   "test": "T7 „Nervensystem-Coach bewertet“ (Kopie @dr.michael.lorrain „Neurologe bewertet: Schlaf“, 533,7 Tsd. = 147x Median 3,6 Tsd.), 7 Folien, 1 Gewohnheit pro Folie mit Note /10. Direkt nach der T5-Serie einplanen (vor N25/N26)."
   }
  ]
 }

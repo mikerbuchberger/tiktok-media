@@ -9,8 +9,9 @@ Regeln (Mike):
 
 Aufruf: python3 tools/build_posts.py tools/specs_X.json <datum>
 Spec-Beispiel: tools/specs_v2_beispiel.json
-Folientypen: text, liste, vergleich, diagramm, bild
+Folientypen: text, liste, vergleich, bewertung (ab 18.12. T7), diagramm, bild
 Cover-Grafik ("art"): vs, icons, diagramm, bild, koerper (ab 11.12.: T3 Körper-Cover, Kopie Outlier @danielotmar_official „DER STRESS MUSKEL“; ab 15.12. T5: vorzeile/nachzeile + Zonen kopf/alle, Serien-Label „KÖRPER | 1/3“, Kopie @hokibalance)
+Cover „bewertung“ (ab 18.12. T7): Kopie @dr.michael.lorrain „Neurologe bewertet“, Beispiel tools/specs_2026-12-18.json
 Diagramme: toleranzfenster, stresskurve, zustaende, balken
 Icons: Dateiname ohne .png aus tools/icons (Fluent 3D Emoji, MIT).
 """
@@ -302,6 +303,8 @@ def cover_koerper(spec):
 def cover(spec):
     if spec.get('art', {}).get('type') == 'koerper':
         return cover_koerper(spec)
+    if spec.get('art', {}).get('type') == 'bewertung':
+        return cover_bewertung(spec)
     im = base(); d = ImageDraw.Draw(im)
     art = spec.get('art', {'type': 'icons', 'icons': ['brain']})
     gy0, gy1 = 240, 1000
@@ -441,7 +444,81 @@ def cta(spec):
     return im
 
 
-TYPES = {'text': text_slide, 'liste': liste, 'vergleich': vergleich}
+# ---------- T7 (18.12.2026): „Coach bewertet“ – Kopie Outlier @dr.michael.lorrain „Neurologe bewertet: Schlaf“ (533,7 Tsd. = 147x Median) ----------
+def score_col(v):
+    return RED if v <= 3 else (ORANGE if v <= 6 else GREEN)
+
+
+def score_ring(v, size, label=None):
+    """Kreis mit Bogen v/10 und großer Zahl in der Mitte."""
+    u = 4; S = size * u
+    im = Image.new('RGBA', (S, S), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
+    w = int(S * 0.085); pad = w
+    g.ellipse([pad, pad, S - pad, S - pad], outline=(232, 224, 214), width=w)
+    col = score_col(v) if isinstance(v, (int, float)) else ACC
+    frac = (v / 10) if isinstance(v, (int, float)) else 0.75
+    g.arc([pad, pad, S - pad, S - pad], -90, -90 + 360 * frac, fill=col, width=w)
+    txt = str(v) if label is None else label
+    ft = ImageFont.truetype(P['ExtraBold'], int(S * 0.34))
+    tw = g.textlength(txt, font=ft); bb = g.textbbox((0, 0), txt, font=ft)
+    g.text(((S - tw) / 2, S * 0.40 - (bb[3] - bb[1]) / 2 - bb[1]), txt, font=ft, fill=col if label is None else DARK)
+    f2 = ImageFont.truetype(P['Bold'], int(S * 0.11))
+    t2 = '/10'; tw2 = g.textlength(t2, font=f2)
+    g.text(((S - tw2) / 2, S * 0.64), t2, font=f2, fill=LIGHT)
+    return im.resize((size, size), Image.LANCZOS)
+
+
+def cover_bewertung(spec):
+    """Label-Pille „NERVENSYSTEM-COACH BEWERTET“, Versalien-Titel, Icon-Reihe mit ?/10-Ring, Hook."""
+    im = base(); d = ImageDraw.Draw(im); art = spec['art']
+    lab = art.get('label', 'NERVENSYSTEM-COACH BEWERTET'); fl = F('Bold', 34)
+    lw = d.textlength(lab, font=fl)
+    d.rounded_rectangle([W/2 - lw/2 - 34, 170, W/2 + lw/2 + 34, 234], 32, fill=DARK)
+    d.text((W/2 - lw/2, 180), lab, font=fl, fill='white')
+    y = 290
+    for ln in art['titel'].split('\n'):
+        ft = F('ExtraBold', 128)
+        while d.textlength(ln, font=ft) > W - 120: ft = F('ExtraBold', ft.size - 6)
+        tw = d.textlength(ln, font=ft); d.text((W/2 - tw/2, y), ln, font=ft, fill=DARK); y += int(ft.size * 1.08)
+    y += 50
+    # Icon-Reihe um den ?/10-Ring
+    ring = score_ring(None, 380, label='?')
+    ics = art.get('icons', [])[:4]
+    im.alpha_composite(ring, ((W - 380) // 2, y))
+    pos = [(70, y + 10), (W - 70 - 200, y + 10), (110, y + 220), (W - 110 - 200, y + 220)]
+    for nm, (x, yy) in zip(ics, pos):
+        paste_icon(im, nm, x, yy, 200)
+    d = ImageDraw.Draw(im)
+    y += 460
+    size, _ = fit(d, spec['hook'], TW, 330, [74, 68, 62, 58], headline, weight='ExtraBold')
+    y = headline(d, X0, y, spec['hook'], size, TW, weight='ExtraBold')
+    if spec.get('sub'):
+        rich(d, X0, y + 20, spec['sub'], 42, TW, color=GREY, bold=DARK)
+    d.text((X0, 1600), 'swipe', font=F('SemiBold', 36), fill=ACC)
+    arrow(d, X0 + 118, 1626, ACC, 44)
+    return im
+
+
+def bewertung(s, i, n):
+    """Eine Gewohnheit pro Folie: Icon + Name, großer Score-Ring, kurze Begründung."""
+    im, lay, d = _start(i, n)
+    y = TOP
+    paste_icon(lay, s['icon'], X0 - 10, y, 190)
+    ring = score_ring(s['score'], 300)
+    lay.alpha_composite(ring, (W - X0 - 300, y - 20))
+    d = ImageDraw.Draw(lay)
+    y += 310
+    hs, _ = fit(d, s['title'], TW, 260, [78, 72, 66, 60], headline)
+    y = headline(d, X0, y, s['title'], hs, TW) + 18
+    verdict = s.get('urteil')
+    if verdict:
+        d.text((X0, y), verdict, font=F('Bold', 46), fill=score_col(s['score'])); y += 80
+    bs, _ = fit(d, s['body'], TW, BOTTOM - y, [52, 50, 48, 46, 44, 42, 40], rich)
+    y = rich(d, X0, y, s['body'], bs, TW)
+    return center(im, lay, y)
+
+
+TYPES = {'text': text_slide, 'liste': liste, 'vergleich': vergleich, 'bewertung': bewertung}
 
 
 def build(spec, outdir):
